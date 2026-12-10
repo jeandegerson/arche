@@ -51,7 +51,7 @@
  #extraActions .world-action{padding:2px 4px 2px 19px;font:11px/1.02 system-ui}
  #extraActions .world-action::before{width:12px;height:12px;left:4px}
 }
-</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.133</span><header><h1>Archē</h1><small>v0.12.133 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.112"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
+</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.134</span><header><h1>Archē</h1><small>v0.12.134 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.112"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
  // Bound the cost of full-screen canvas passes on high-density displays.
  const budgetRatio=Math.sqrt(2200000/Math.max(1,width*height));
  return Math.min(dpr,Math.max(1,Math.min(2,Math.floor(budgetRatio*4)/4)));
@@ -1920,18 +1920,24 @@ function paintPrecipitation(ctx,w,h,bounds,amount,snow){
  ctx.fillRect(0,0,w,h);
  ctx.beginPath();
  const count=Math.floor(precipitationParticles.length*amount);
+ const shelters=[];
+ for(const [left] of cabaneFootings()){
+  if(left+cabaneWidth<bounds.min.x||left>bounds.max.x||!cabaneRoofComplete(left))continue;
+  shelters.push({left,right:left+cabaneWidth,y:cabaneRoofGeometry(left).y-30});
+ }
+ const sheltered=(x,y)=>{const wx=bounds.min.x+x/w*(bounds.max.x-bounds.min.x),wy=bounds.min.y+y/h*(bounds.max.y-bounds.min.y);return shelters.some(q=>wx>q.left&&wx<q.right&&wy>q.y);};
  if(snow){
   ctx.fillStyle='rgba(235,241,244,'+(.26+amount*.49)+')';
   for(let i=0;i<count;i++){
    const d=precipitationParticles[i],x=d.x*w+Math.sin(d.y*18+i)*5,y=d.y*h,radius=.75+d.speed*.63;
-   ctx.moveTo(x+radius,y);ctx.arc(x,y,radius,0,Math.PI*2);
+   if(sheltered(x,y))continue;ctx.moveTo(x+radius,y);ctx.arc(x,y,radius,0,Math.PI*2);
   }
   ctx.fill();
  }else{
   ctx.strokeStyle='rgba(190,211,225,'+(amount*.55)+')';ctx.lineWidth=.8;
   for(let i=0;i<count;i++){
    const d=precipitationParticles[i],x=d.x*w,y=d.y*h;
-   ctx.moveTo(x,y);ctx.lineTo(x-2-weatherWind*12,y-12*d.speed);
+   if(sheltered(x,y))continue;ctx.moveTo(x,y);ctx.lineTo(x-2-weatherWind*12,y-12*d.speed);
   }
   ctx.stroke();
  }
@@ -3334,7 +3340,7 @@ function loadTrunkMoves(records){
  for(const [key,q] of Object.entries(records||{})){
   if(!/^\d+$/.test(key)||!Number.isFinite(q?.x)||q.x<12||q.x>worldWidth-12)continue;
   const f=q.fitted;
-  if(f&&(!Number.isFinite(f.left)||f.left<24||f.left+cabaneWidth>worldWidth-24||![0,1,2,3,4,5,6].includes(f.side)||
+  if(f&&(!Number.isFinite(f.left)||f.left<24||f.left+cabaneWidth>worldWidth-24||![0,1,2,3,4,5,6,7,8,9,10,11].includes(f.side)||
    !Number.isInteger(f.course??0)||(f.course??0)<0||(f.course??0)>=cabaneWallCourses||
    f.side===3&&f.course!==cabaneWallCourses-1))continue;
   trunkMoves.set(key,{x:q.x,owner:typeof q.owner==='string'?q.owner:null,until:Number.isFinite(q.until)?q.until:0,fitted:f||null});
@@ -3390,6 +3396,38 @@ function checkpointTrunkDrag(release){
   if(release)trunkDrag=null;
  });
 }
+function cabaneWallsComplete(left){
+ return Array.from({length:cabaneWallCourses},(_,course)=>course).every(course=>[0,4,5,6].every(side=>projectedCabaneTimber(left,course,side)));
+}
+function cabaneRoofFrameReady(left){return [7,8,9,10,11].every(side=>projectedCabaneTimber(left,0,side));}
+function cabaneRoofBoard(left,i){return 'roof:'+left+':'+i;}
+function cabaneRoofComplete(left){return cabaneRoofFrameReady(left)&&Array.from({length:12},(_,i)=>i).every(i=>woodConsumed.has(cabaneRoofBoard(left,i)));}
+function cabaneRoofGeometry(left){
+ const plan=cabaneFootingPlan(left)||[1,1,1,1];
+ const y=(solidGaitSurface(left)-plan[0]*footingHeight+solidGaitSurface(left+cabaneWidth)-plan[2]*footingHeight)/2-timberRadius-cabaneWallCourses*cabaneCourseRise;
+ return {x:left+cabaneWidth/2,y};
+}
+function cabaneRoofPlankTarget(){
+ if(!human||!heldPlanks.length||swimming||activeCave()||human.plugin.groundTravel?.air||trunkDrag)return null;
+ let best=null,distance=90;
+ for(const [left] of cabaneFootings()){
+  if(!cabaneRoofFrameReady(left))continue;
+  const d=Math.abs(human.position.x-left-cabaneWidth/2);
+  if(d>=distance)continue;
+  const i=Array.from({length:12},(_,i)=>i).find(i=>!woodConsumed.has(cabaneRoofBoard(left,i)));
+  if(i!==undefined){best={left,i};distance=d;}
+ }
+ return best;
+}
+function fitCabaneRoofPlank(){
+ woodAction(()=>{
+  const target=cabaneRoofPlankTarget();if(!target)return;
+  const p=heldPlanks.pop(),index=visiblePlanks.indexOf(p);
+  if(index<0){heldPlanks.push(p);return;}
+  detachPile(p);visiblePlanks.splice(index,1);woodConsumed.add(woodId(p));woodConsumed.add(cabaneRoofBoard(target.left,target.i));
+  hint(cabaneRoofComplete(target.left)?'Cabane complete':'Roof plank fitted');
+ });
+}
 function cabaneTimberTarget(b,x=b?.position.x){
  if(!b||swimming||b.plugin.floatingTrunk||!Number.isFinite(x))return null;
  let target=null,distance=Infinity;
@@ -3397,6 +3435,14 @@ function cabaneTimberTarget(b,x=b?.position.x){
   const plan=cabaneFootingPlan(left);
   if(!plan||!cabaneFootingsReady(pads,plan))continue;
   const mid=left+cabaneWidth/2;
+  if(cabaneWallsComplete(left)){
+   const d=Math.abs(x-mid);
+   if(d<distance&&d<=Math.max(52,b.plugin.wood.length/2+24)&&b.plugin.wood.length>=85){
+    const side=[7,8,9,10,11].find(side=>!projectedCabaneTimber(left,0,side));
+    if(side!==undefined){target={left,side,course:0};distance=d;}
+   }
+   continue;
+  }
   // Each wall advances on its own supported course; do not block the
   // front wall on an unfinished rear or end wall.
   for(const side of [6,0,4,5]){
@@ -3433,7 +3479,7 @@ function fitCabaneTimber(){
   trunkMoves.set(control.key,fitted);trunkDrag=null;applyTrunkMove(b,fitted);
   const complete=Array.from({length:cabaneWallCourses},(_,course)=>course).every(course=>
    [0,4,5,6].every(side=>projectedCabaneTimber(current.left,course,side)));
-  hint(complete?'Cabane walls complete':current.side===6?'Front timber fitted':current.side?'End timber fitted':'Wall timber fitted');
+  hint(current.side>=7?(cabaneRoofFrameReady(current.left)?'Roof frame complete':'Roof timber fitted'):complete?'Cabane walls complete':current.side===6?'Front timber fitted':current.side?'End timber fitted':'Wall timber fitted');
  });
 }
 function trunkTowPathClear(x,edge,direction,half){
@@ -3506,6 +3552,8 @@ function trunkHaulTarget(b){
 const dragTrunkButton=extraAction('Drag trunk',startTrunkDrag);
 const releaseTrunkButton=extraAction('Let go of trunk',()=>checkpointTrunkDrag(true));
 const fitTimberButton=extraAction('Fit wall timber',fitCabaneTimber);
+const roofPlankButton=extraAction('Fit roof plank',fitCabaneRoofPlank);
+Events.on(e,'afterUpdate',()=>{roofPlankButton.style.display=cabaneRoofPlankTarget()?'block':'none';});
 Events.on(e,'afterUpdate',()=>{
  const control=trunkDrag,b=control&&woodTrunks.get(Number(control.key)),move=control&&trunkMoves.get(control.key);
  if(control&&(!b||move?.owner!==woodOwner||move.until<=Date.now()))trunkDrag=null;
@@ -3549,7 +3597,7 @@ Events.on(e,'afterUpdate',()=>{
  dragTrunkButton.style.display=nearbyTowableTrunk()?'block':'none';
  releaseTrunkButton.style.display=trunkDrag?'block':'none';
  const target=trunkDrag&&dragHandsFree()&&cabaneTimberTarget(b);
- if(target)updateWorldAction(fitTimberButton,target.side===6?'Fit front timber':target.side?'Fit end timber':'Fit wall timber');
+ if(target)updateWorldAction(fitTimberButton,target.side>=7?(target.side<=8?'Fit roof beam':target.side===9?'Fit ridge beam':'Fit rafter'):target.side===6?'Fit front timber':target.side?'Fit end timber':'Fit wall timber');
  fitTimberButton.style.display=target?'block':'none';
 
 });
@@ -3562,6 +3610,30 @@ worldOverlay(()=>{
  const y=b.position.y+Math.cos(b.angle)*direction*b.plugin.wood.length*.46;
  ctx.strokeStyle='#a3926e';ctx.lineWidth=1.4;ctx.beginPath();
  ctx.moveTo(h.x,h.y);ctx.quadraticCurveTo((h.x+x)/2,(h.y+y)/2+5,x,y);ctx.stroke();
+});
+worldOverlay(()=>{
+ const ctx=r.context;
+ for(const [left] of cabaneFootings()){
+  if(left+cabaneWidth+20<r.bounds.min.x||left-20>r.bounds.max.x)continue;
+  const {x,y}=cabaneRoofGeometry(left),half=cabaneWidth/2+8;
+  const has=side=>!!projectedCabaneTimber(left,0,side);
+  if(!has(7))continue;
+  ctx.save();ctx.translate(x,y);
+  const beam=(x1,y1,x2,y2,color,width=5)=>{ctx.strokeStyle=color;ctx.lineWidth=width;ctx.lineCap='round';ctx.beginPath();ctx.moveTo(x1,y1);ctx.lineTo(x2,y2);ctx.stroke();};
+  if(has(7))beam(-half,0,half,0,'#594532');
+  if(has(8))beam(-half,-5,half,-5,'#806247');
+  if(has(9))beam(-half+8,-37,half-8,-37,'#806247');
+  if(has(10))beam(-half,0,-half+8,-37,'#806247');
+  if(has(11))beam(half,0,half-8,-37,'#806247');
+  for(let i=0;i<12;i++){
+   if(!woodConsumed.has(cabaneRoofBoard(left,i)))continue;
+   const a=i%6,front=i>=6,w=2*half/6,l=-half+a*w;
+   ctx.fillStyle=front?(a%2?'#927455':'#a18463'):(a%2?'#69543f':'#755e46');
+   ctx.strokeStyle='#514332';ctx.lineWidth=.7;
+   ctx.beginPath();ctx.moveTo(l,front?0:-5);ctx.lineTo(l+w,front?0:-5);ctx.lineTo(l+w*.88+1,-37);ctx.lineTo(l+w*.12,-37);ctx.closePath();ctx.fill();ctx.stroke();
+  }
+  ctx.restore();
+ }
 });
 function drawTimberPlank(ctx,species,lit=color=>color){
  const {face,grain}=timberColorsFor(species);
@@ -3854,7 +3926,7 @@ const actionGroups=[
  ['canoe','Drag canoe'],
  ['canoe','Board canoe'],
  ['canoe','Let go','Exit canoe'],
- ['stone','Set cabane footing','Take footing slab','Fit wall timber'],
+ ['stone','Set cabane footing','Take footing slab','Fit wall timber','Fit roof beam','Fit ridge beam','Fit rafter','Fit roof plank'],
  ['log','Drag trunk','Let go of trunk']
 ];
 const worldActionSlots=new Map(actionGroups.flatMap(([icon,...labels],slot)=>
