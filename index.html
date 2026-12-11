@@ -51,7 +51,7 @@
  #extraActions .world-action{padding:2px 4px 2px 19px;font:11px/1.02 system-ui}
  #extraActions .world-action::before{width:12px;height:12px;left:4px}
 }
-</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.162</span><header><h1>Archē</h1><small>v0.12.162 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.112"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
+</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.163</span><header><h1>Archē</h1><small>v0.12.163 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.112"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
  // Bound the cost of full-screen canvas passes on high-density displays.
  const budgetRatio=Math.sqrt(2200000/Math.max(1,width*height));
  return Math.min(dpr,Math.max(1,Math.min(2,Math.floor(budgetRatio*4)/4)));
@@ -4188,6 +4188,31 @@ function faunaHabitat(k,x){
  if(h.wet)return false;
  return k==='ibex'?h.biome==='alpine':k==='wolf'?['conifer','woodland','steppe'].includes(h.biome):k==='deer'?['conifer','woodland','steppe','plains','grassland'].includes(h.biome):['coast','dunes','conifer','woodland','steppe','plains','grassland','desert','oasis'].includes(h.biome);
 }
+function updateGull(a,dt,rand,px,cave){
+ const dry=x=>x>20&&x<worldWidth-20&&faunaHabitat('gull',x)&&!canoeWater(x);
+ const land=()=>{for(let n=0;n<14;n++){const x=a.x+(n===0?0:(n%2?1:-1)*Math.ceil(n/2)*35);if(dry(x))return x;}return null;};
+ const set=(state,duration,target,alt)=>{a.state=state;a.until=a.t+duration;a.target=target;a.altTarget=alt;};
+ if(a.alt===undefined){a.alt=dry(a.x)&&rand()<.7?0:70+rand()*160;a.vx=0;a.state=a.alt?'glide':'rest';a.target=a.x;a.altTarget=a.alt;a.until=a.t+4+rand()*14;}
+ const ground=a.alt<3,night=sunlight()<.15,remote=faunaNetwork?.threat(a.x,45);
+ const threat=ground&&((!cave&&cabaneInterior===null&&Math.abs(px-a.x)<38)||remote);
+ if(threat){const away=Math.sign(a.x-(remote?.x??px))||a.dir;set('takeoff',4+rand()*3,a.x+away*180,90+rand()*100);}
+ else if(a.state==='landing'&&Math.abs(a.target-a.x)<12&&a.alt<3){a.alt=0;set(night?'rest':'forage',8+rand()*20,a.x,0);}
+ else if(a.t>=a.until){
+  const spot=land(),roll=rand(),dir=rand()<.5?-1:1;
+  if(ground){if(night||roll<.4)set('rest',12+rand()*30,a.x,0);else if(roll<.8&&dry(a.x+dir*25))set('forage',4+rand()*7,a.x+dir*25,0);else set('takeoff',5+rand()*5,a.x+dir*180,80+rand()*180);}
+  else if(spot!==null&&(night||roll<.55))set('landing',15,spot,0);
+  else set(roll<.75?'glide':'flight',5+rand()*12,a.x+dir*(120+rand()*260),65+rand()*220);
+ }
+ const delta=a.target-a.x,landing=a.state==='landing',walking=a.state==='forage',rest=a.state==='rest';
+ const desired=rest?0:Math.sign(delta)*Math.min(walking?9:landing?34:55,Math.abs(delta)*1.5);
+ a.vx=(a.vx||0)+(desired-(a.vx||0))*Math.min(1,dt*2);
+ const nx=a.x+a.vx*dt;if(faunaHabitat('gull',nx)&&(!walking||dry(nx)))a.x=nx;else{a.vx=0;a.until=a.t;}
+ if(Math.abs(a.vx)>1)a.dir=Math.sign(a.vx);
+ const goal=landing&&Math.abs(delta)>18?Math.max(12,Math.min(a.altTarget+Math.abs(delta)*.4,90)):a.altTarget;
+ a.alt=Math.max(0,a.alt+Math.max(-24*dt,Math.min(38*dt,(goal-a.alt)*dt*1.3)));
+ if(landing&&Math.abs(delta)<12&&a.alt<3&&!dry(a.x)){a.until=a.t;a.altTarget=70;a.state='takeoff';}
+ a.motion=Math.min(1,Math.abs(a.vx)/9);a.pace=walking?.5:1;a.gait=(a.gait||0)+dt*10*a.motion;
+}
 Events.on(e,'afterUpdate',()=>{
  if(!human)return;
  const now=performance.now();if(now-faunaLastTick<65)return;const dt=Math.min(.12,(now-faunaLastTick)/1000);faunaLastTick=now;const px=human.position.x,cell=Math.floor(px/faunaSpan),cave=activeCave();const animals=[...fauna.values()];for(const c of faunaSeeded)if(Math.abs(c-cell)>4)faunaSeeded.delete(c);
@@ -4208,6 +4233,7 @@ Events.on(e,'afterUpdate',()=>{
   const visible=a.x>=r.bounds.min.x-100&&a.x<=r.bounds.max.x+100;const remoteNear=faunaNetwork?.threat(a.x,250);if(!visible&&!remoteNear&&!a.cave){a.sleepDt=(a.sleepDt||0)+dt;if(a.sleepDt<.32)continue;}const stepDt=dt+(a.sleepDt?Math.max(0,a.sleepDt-dt):0);a.sleepDt=0;
   a.t+=stepDt;
   const rand=()=>{a.seed=((a.seed||Math.floor(a.home*7919+a.t*1000)) *1664525+1013904223)>>>0;return a.seed/4294967296;};
+  if(a.k==='gull'){updateGull(a,stepDt,rand,px,cave);continue;}
   const d=a.x-px,dist=Math.abs(d),aquatic=a.k==='fish',air=a.k==='gull'||a.k==='bat',grazer=['rabbit','deer','ibex'].includes(a.k);
   if(!a.temper){a.temper=.65+rand()*.75;a.state='wander';a.until=a.t+2+rand()*8;a.alert=0;a.target=a.x+a.dir*(35+rand()*100);a.range=100+rand()*230;}
   const playerThreat=dist<220&&!cave&&!a.cave&&cabaneInterior===null&&Math.abs(human.position.y-solidGaitSurface(a.x))<100;
@@ -4272,7 +4298,7 @@ worldOverlay(()=>{
   const [speed,scale,color]=faunaTypes[a.k],w=['fish','turtle','gull'].includes(a.k)?canoeWater(a.x):null;const now=performance.now(),rdt=Math.min(.05,Math.max(0,(now-(a.renderAt??now))/1000));a.renderAt=now;a.renderX=(a.renderX??a.x)+(a.x-(a.renderX??a.x))*(1-Math.exp(-rdt*18));a.renderGait=(a.renderGait??a.gait??0)+((a.gait||0)-(a.renderGait??a.gait??0))*(1-Math.exp(-rdt*18));a.renderMotion=(a.renderMotion??a.motion??0)+((a.motion||0)-(a.renderMotion??a.motion??0))*(1-Math.exp(-rdt*10));let y=solidGaitSurface(a.renderX);
   if(a.k==='fish'){if(!w)continue;y=w.y+Math.min(w.depth-5,12+8*(1+Math.sin(a.t*.7)));}
   if(a.k==='turtle'&&w)y=w.y+3;
-  if(a.k==='gull')y=(w?w.y:y)-55-22*Math.sin(a.t*.7);
+  if(a.k==='gull'){a.renderAlt=(a.renderAlt??a.alt??0)+((a.alt??0)-(a.renderAlt??a.alt??0))*(1-Math.exp(-rdt*8));y=(w?w.y:y)-7-a.renderAlt;if(y<r.bounds.min.y-35||y>r.bounds.max.y+35)continue;}
   if(a.cave){const v=physicalGeometry.regions(a.x).find(v=>v.id===a.cave);if(!v)continue;y=v.top+Math.min((v.bottom-v.top)*.6,12+8*(1+Math.sin(a.t*2)));}
   ctx.save();ctx.translate(a.renderX,y);ctx.scale(a.dir*scale,scale);
   const lit=caveAmbientPalette(cave,a.x),coat=lit(color),dark=lit('#51483e'),light=lit(ecoMix(color,'#e3d4b4',.38)),shade=lit(ecoMix(color,'#302d29',.36));
@@ -4282,7 +4308,12 @@ worldOverlay(()=>{
   function shape(c,fn){ctx.fillStyle=c;ctx.beginPath();fn(ctx);ctx.closePath();ctx.fill();}
   function body(x,y,rx,ry){const g=ctx.createLinearGradient(0,y-ry,0,y+ry);g.addColorStop(0,light);g.addColorStop(.45,coat);g.addColorStop(1,shade);oval(x,y,rx,ry,g);}
   function eye(x,y){oval(x,y,.8,.8,lit('#24231f'));oval(x+.2,y-.25,.22,.22,light);}
-  if(a.k==='gull'||a.k==='bat'){
+  if(a.k==='gull'&&(a.renderAlt||0)<3){
+   const peck=a.state==='forage'?Math.max(0,Math.sin(a.t*3))**8:0,walk=a.state==='forage'?m:0;
+   for(const off of [0,Math.PI]){const f=Math.sin(gait+off)*walk;line([[0,2],[f*2,5],[f*4,7]],lit('#b99a62'),1);line([[f*4,7],[f*4+2,7]],lit('#b99a62'),1);}
+   body(-1,0,7,3.6);oval(-3,-.5,6,2.6,shade,-.12);oval(-5,1,4,1.2,dark);
+   const hy=-4+peck*7,hx=5+peck*3;line([[3,0],[hx,hy]],coat,3);oval(hx,hy,2.8,2.4,coat);eye(hx+1,hy-.6);shape(lit('#c6a35b'),p=>{p.moveTo(hx+2,hy);p.lineTo(hx+6,hy+peck*2);p.lineTo(hx+2,hy+1);});
+  }else if(a.k==='gull'||a.k==='bat'){
    const bat=a.k==='bat',glide=a.state==='glide',f=Math.sin(a.t*(bat?23:10)),amp=glide?.08:1,span=bat?13:20;
    const flap=f*amp,fold=(1-Math.cos(a.t*(bat?23:10)))*.5*amp;
    ctx.rotate(Math.sin(a.t*2)*.045);
