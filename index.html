@@ -51,7 +51,7 @@
  #extraActions .world-action{padding:2px 4px 2px 19px;font:11px/1.02 system-ui}
  #extraActions .world-action::before{width:12px;height:12px;left:4px}
 }
-</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.151</span><header><h1>Archē</h1><small>v0.12.151 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.112"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
+</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.152</span><header><h1>Archē</h1><small>v0.12.152 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.112"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
  // Bound the cost of full-screen canvas passes on high-density displays.
  const budgetRatio=Math.sqrt(2200000/Math.max(1,width*height));
  return Math.min(dpr,Math.max(1,Math.min(2,Math.floor(budgetRatio*4)/4)));
@@ -3985,7 +3985,11 @@ else if(p.meta.chop){
 let y=p.pose[0][1]-36;
 while(labels.some(label=>Math.abs(label.x-x)<48&&Math.abs(label.y-y)<12))y-=14;
 labels.push({x,y});
-ctx.fillText(p.name||'Traveller '+key.slice(0,4),x,y)}if(playerName&&human){ctx.fillStyle='#e8e4cf';ctx.font='10px system-ui';ctx.textAlign='center';ctx.fillText(playerName,human.position.x,human.position.y-36)}if(Date.now()-lastStatus>1000){lastStatus=Date.now();status.textContent=connected&&presenceCount?presenceCount+' online':connectionStatus}});nameReady.then(()=>import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/+esm')).then(async ({createClient})=>{const client=createClient('https://tiohseyhyuvczlslvnzj.supabase.co','sb_publishable_Ybi6NO7xNEjeBXRm1L894Q_gcvvclcp',{auth:{persistSession:false,autoRefreshToken:false},global:{headers:{'x-arche-character':characterId}}});let lastCheckpoint='',checkpointBusy=false;async function syncCheckpoint(){if(!human||!playerName||checkpointBusy)return;const row={id:characterId,name:playerName,x:Math.max(0,Math.min(worldWidth,Math.round(human.position.x))),face:facing===-1?-1:1};const sig=JSON.stringify(row);if(sig===lastCheckpoint)return;checkpointBusy=true;try{const {error}=await client.from('arche_character_checkpoints').upsert({...row,updated_at:new Date().toISOString()});if(!error)lastCheckpoint=sig;else console.warn('Character checkpoint',error)}finally{checkpointBusy=false}}setInterval(syncCheckpoint,5000);syncCheckpoint();const ch=client.channel('arche-world-prototype-v2',{config:{broadcast:{self:false,ack:false},presence:{key:id}}});function applyTreeEvent(v,restore){
+ctx.fillText(p.name||'Traveller '+key.slice(0,4),x,y)}if(playerName&&human){ctx.fillStyle='#e8e4cf';ctx.font='10px system-ui';ctx.textAlign='center';ctx.fillText(playerName,human.position.x,human.position.y-36)}if(Date.now()-lastStatus>1000){lastStatus=Date.now();status.textContent=connected&&presenceCount?presenceCount+' online':connectionStatus}});nameReady.then(()=>import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/+esm')).then(async ({createClient})=>{const client=createClient('https://tiohseyhyuvczlslvnzj.supabase.co','sb_publishable_Ybi6NO7xNEjeBXRm1L894Q_gcvvclcp',{auth:{persistSession:false,autoRefreshToken:false},global:{headers:{'x-arche-character':characterId}}});let lastCheckpoint='',checkpointBusy=false;async function syncCheckpoint(){if(!human||!playerName||checkpointBusy)return;const row={id:characterId,name:playerName,x:Math.max(0,Math.min(worldWidth,Math.round(human.position.x))),face:facing===-1?-1:1};const sig=JSON.stringify(row);if(sig===lastCheckpoint)return;checkpointBusy=true;try{const {error}=await client.from('arche_character_checkpoints').upsert({...row,updated_at:new Date().toISOString()});if(!error)lastCheckpoint=sig;else console.warn('Character checkpoint',error)}finally{checkpointBusy=false}}setInterval(syncCheckpoint,5000);syncCheckpoint();const ch=client.channel('arche-world-prototype-v2',{config:{broadcast:{self:false,ack:false},presence:{key:id}}});
+ const wildlifePeers=new Map();
+ faunaNetwork={owner(cell){const now=Date.now(),candidates=[];if(human&&Math.abs(Math.floor(human.position.x/faunaSpan)-cell)<=4)candidates.push(id);for(const [pid,p] of wildlifePeers)if(now-p.at<3500&&Math.abs(p.cell-cell)<=3)candidates.push(pid);return !candidates.length||candidates.sort()[0]===id;},threat(x,range){for(const p of wildlifePeers.values())if(Date.now()-p.at<3500&&!p.inside&&!p.cave&&Math.abs(p.x-x)<range*(p.noisy?1.5:1))return p;return null;}};
+ ch.on('broadcast',{event:'fauna-state'},({payload:p})=>{if(!p||typeof p.id!=='string'||!Number.isFinite(p.x)||!Array.isArray(p.animals))return;wildlifePeers.set(p.id,{x:p.x,cell:Math.floor(p.x/faunaSpan),at:Date.now(),inside:p.inside,cave:p.cave,noisy:p.noisy});for(const [key,v] of p.animals.slice(0,100)){if(!v||!Object.hasOwn(faunaTypes,v.k)||!Number.isFinite(v.x)||!Number.isFinite(v.cell)||faunaNetwork.owner(v.cell)||Math.abs(v.cell-Math.floor(human.position.x/faunaSpan))>4)continue;const old=fauna.get(key);fauna.set(key,{...v,x:old?.x??v.x,net:{x:v.x}});}for(const q of (p.tracks||[]).slice(0,40))if(Number.isFinite(q.x)&&Number.isFinite(q.y)&&Number.isFinite(q.at)&&!faunaTracks.some(t=>t.x===q.x&&t.at===q.at))faunaTracks.push(q);if(faunaTracks.length>240)faunaTracks.splice(0,faunaTracks.length-240);});
+ setInterval(()=>{if(!connected||!human)return;const x=human.position.x,cell=Math.floor(x/faunaSpan);ch.send({type:'broadcast',event:'fauna-state',payload:{id,x,inside:cabaneInterior!==null,cave:!!activeCave(),noisy:!!chopAction||Math.abs(human.velocity.x)>2,animals:[...fauna].filter(([k,v])=>Math.abs(v.cell-cell)<=3&&faunaNetwork.owner(v.cell)).map(([k,v])=>[k,{...v,net:null}]),tracks:faunaTracks.filter(q=>Date.now()-q.at<1800&&faunaNetwork.owner(Math.floor(q.x/faunaSpan)))}});},650);function applyTreeEvent(v,restore){
   const q=scenicTrees.find(t=>Math.abs(t.x-v.x)<.01)||plants.find(t=>Math.abs(t.x-v.x)<.01);
   if(q&&!choppedTrees.has(q.x))finishChop(q,v.dir,true,restore,v.pose);
 }
@@ -4106,7 +4110,7 @@ Events.on(e,'afterUpdate',()=>{
 });
 
 // Expanded fauna, separate from ambient birds and insects.
-const fauna=new Map(),faunaSpan=320;
+const fauna=new Map(),faunaSpan=320,faunaTracks=[];let faunaNetwork=null;
 const faunaTypes={rabbit:[24,.65,'#93816a'],deer:[23,1.35,'#98714d'],wolf:[31,1,'#777a70'],ibex:[20,1.05,'#8d8270'],gull:[48,1,'#e4e3d8'],fish:[24,1,'#819e9d'],turtle:[9,1,'#737c49'],bat:[36,.65,'#51484a']};
 function faunaHabitat(k,x){
  const h=archeWorld.sample(x),w=canoeWater(x);
@@ -4120,7 +4124,7 @@ Events.on(e,'afterUpdate',()=>{
  if(!human)return;
  const dt=Math.min(.05,e.timing.lastDelta/1000),px=human.position.x,cell=Math.floor(px/faunaSpan),cave=activeCave();
  for(let i=cell-3;i<=cell+3;i++){
-  const x=i*faunaSpan+40+landscapeNoise(i*19+31)*240;if(x<20||x>worldWidth-20)continue;
+  if(faunaNetwork&&!faunaNetwork.owner(i))continue;const x=i*faunaSpan+40+landscapeNoise(i*19+31)*240;if(x<20||x>worldWidth-20)continue;
   for(const [j,k] of Object.keys(faunaTypes).entries()){
    if(k==='bat')continue;const n=landscapeNoise(i*73+j*113+901);
    if(n>(k==='wolf'?.13:k==='turtle'?.25:.65)||!faunaHabitat(k,x))continue;
@@ -4132,6 +4136,7 @@ Events.on(e,'afterUpdate',()=>{
  if(cave&&!fauna.has('bat:'+cave.id))fauna.set('bat:'+cave.id,{k:'bat',x:px,home:px,dir:1,t:0,move:1,cell,cave:cave.id});
  for(const [id,a] of fauna){
   if(Math.abs(a.cell-cell)>4||(a.cave&&a.cave!==cave?.id)){fauna.delete(id);continue;}
+  if(faunaNetwork&&!faunaNetwork.owner(a.cell)){if(a.net){a.x+=(a.net.x-a.x)*Math.min(1,dt*8);a.t+=dt;a.gait=(a.gait||0)+dt*7*(a.pace||1)*(a.motion||0);}continue;}
   a.t+=dt;
   const rand=()=>{a.seed=((a.seed||Math.floor(a.home*7919+a.t*1000)) *1664525+1013904223)>>>0;return a.seed/4294967296;};
   const d=a.x-px,dist=Math.abs(d),aquatic=a.k==='fish',air=a.k==='gull'||a.k==='bat',grazer=['rabbit','deer','ibex'].includes(a.k);
@@ -4139,7 +4144,7 @@ Events.on(e,'afterUpdate',()=>{
   const playerThreat=!cave&&!a.cave&&cabaneInterior===null&&Math.abs(human.position.y-solidGaitSurface(a.x))<100;
   const noise=chopAction?145:Math.abs(human.velocity.x)>2?90:42;
   const predator=grazer?[...fauna.values()].find(b=>b.k==='wolf'&&Math.abs(b.x-a.x)<75*a.temper):null;
-  const threat=predator||(playerThreat&&dist<noise*a.temper&&['rabbit','deer','ibex','gull','turtle'].includes(a.k)?{x:px}:null);
+  const remoteThreat=faunaNetwork?.threat(a.x,noise*a.temper);const threat=predator||(remoteThreat&&['rabbit','deer','ibex','gull','turtle'].includes(a.k)?remoteThreat:null)||(playerThreat&&dist<noise*a.temper&&['rabbit','deer','ibex','gull','turtle'].includes(a.k)?{x:px}:null);
   const prey=a.k==='wolf'?[...fauna.values()].filter(b=>['rabbit','deer'].includes(b.k)&&Math.abs(b.x-a.x)<145).sort((b,c)=>Math.abs(b.x-a.x)-Math.abs(c.x-a.x))[0]:null;
   const set=(state,seconds,target)=>{a.state=state;a.until=a.t+seconds;if(Number.isFinite(target))a.target=target;};
   a.alert=Math.max(0,a.alert-dt);a.energy=Math.max(.15,Math.min(1,(a.energy??1)+dt*(['flee','chase'].includes(a.state)?-.065:['rest','recover','graze'].includes(a.state)?.045:.009)));
@@ -4158,7 +4163,12 @@ Events.on(e,'afterUpdate',()=>{
   else if(a.t>=a.until){
    const roll=rand(),dir=rand()<.55?a.dir:-a.dir;
    const neighbor=grazer?[...fauna.values()].find(b=>b!==a&&b.k===a.k&&Math.abs(b.x-a.x)<95):null;
-   if(neighbor&&neighbor.state==='flee'){set('flee',2+rand()*3,a.x+neighbor.dir*(55+rand()*70));}
+   const water=(!air&&!aquatic&&a.k!=='turtle')?ponds.find(p=>p.kind!=='ice'&&p.kind!=='sea'&&Math.min(Math.abs(p.left-a.x),Math.abs(p.right-a.x))<110):null;
+   const shelter=rainAmount>.55&&!air&&!aquatic?[...scenicTrees,...plants].find(q=>Math.abs(q.x-a.x)<90):null;
+   if(shelter&&roll<.65)set('shelter',8+rand()*12,shelter.x);
+   else if(water&&roll<.25)set('seekwater',5+rand()*9,Math.abs(water.left-a.x)<Math.abs(water.right-a.x)?water.left-5:water.right+5);
+   else if(!air&&!aquatic&&sunlight()<.2&&a.k!=='wolf'&&roll<.5)set('sleep',12+rand()*20,a.x);
+   else if(neighbor&&neighbor.state==='flee'){set('flee',2+rand()*3,a.x+neighbor.dir*(55+rand()*70));}
    else if(!air&&!aquatic&&a.energy<.4)set('rest',5+rand()*10,a.x);
    else if(grazer&&neighbor&&Math.abs(neighbor.x-a.x)>45&&roll<.3)set('wander',3+rand()*5,neighbor.x);
    else if(!air&&!aquatic&&roll<.36)set(grazer?'graze':'rest',3+rand()*14,a.x);
@@ -4169,22 +4179,25 @@ Events.on(e,'afterUpdate',()=>{
   if(prey&&['stalk','chase'].includes(a.state))a.target=prey.x;
   if(aquatic&&a.state==='wander'){const shoal=[...fauna.values()].find(b=>b!==a&&b.k==='fish'&&b.cell===a.cell&&Math.abs(b.x-a.x)>25&&Math.abs(b.x-a.x)<90);if(shoal&&rand()<dt*.8)a.target=shoal.x;}
   if(Math.abs(a.x-a.home)>a.range&&a.state!=='flee'&&a.state!=='chase')a.target=a.home;
-  const still=['rest','graze','watch','recover'].includes(a.state),delta=a.target-a.x;
+  if(a.state==='seekwater'&&Math.abs(a.target-a.x)<6)set('drink',3+rand()*5,a.x);
+  if(a.state==='shelter'&&Math.abs(a.target-a.x)<8)set('rest',8+rand()*12,a.x);
+  const still=['rest','graze','watch','recover','sleep','drink'].includes(a.state),delta=a.target-a.x;
   if(Math.abs(delta)>3)a.dir=Math.sign(delta);
   else if(!still&&a.state!=='chase'){a.until=Math.min(a.until,a.t+.2); }
-  const factor=(a.state==='flee'?2.05:a.state==='chase'?1.8:a.state==='stalk'?.38:a.state==='drift'?.35:a.state==='glide'?.8:.65+.25*a.temper)*(.65+.35*a.energy);a.pace=factor;a.posture=(a.posture||0)+((a.state==='stalk'?1:a.state==='rest'?.65:0)-(a.posture||0))*Math.min(1,dt*3);a.attention=(a.attention||0)+((a.state==='watch'?1:0)-(a.attention||0))*Math.min(1,dt*5);
+  const factor=(a.state==='flee'?2.05:a.state==='chase'?1.8:a.state==='stalk'?.38:a.state==='drift'?.35:a.state==='glide'?.8:.65+.25*a.temper)*(.65+.35*a.energy);a.pace=factor;a.posture=(a.posture||0)+((a.state==='stalk'?1:['rest','sleep'].includes(a.state)?.65:0)-(a.posture||0))*Math.min(1,dt*3);a.attention=(a.attention||0)+((a.state==='watch'?1:0)-(a.attention||0))*Math.min(1,dt*5);
   a.move=still?0:1;a.motion=(a.motion||0)+(a.move-(a.motion||0))*Math.min(1,dt*4);
   a.gait=(a.gait||0)+dt*(a.k==='rabbit'?9:7)*factor*a.motion;
   const nx=a.x+a.dir*faunaTypes[a.k][0]*dt*factor*a.motion;
   let valid=false;
   if(a.cave){const v=physicalGeometry.regions(nx).find(v=>v.id===a.cave);valid=!!v&&v.bottom-v.top>15;}
   else valid=faunaHabitat(a.k,nx)&&(['fish','gull','turtle'].includes(a.k)||Math.abs(solidGaitSurface(nx)-solidGaitSurface(a.x))<(a.k==='ibex'?15:5));
-  if(valid)a.x=nx;else if(a.motion>.05){a.dir*=-1;a.target=a.x+a.dir*(25+rand()*65);a.until=Math.min(a.until,a.t+1+rand()*2);}
+  if(valid){a.x=nx;if(!air&&!aquatic&&a.motion>.3&&Math.abs(a.x-(a.lastTrack??a.x-20))>9){a.lastTrack=a.x;if(snowAmount(a.x)>.3||soilWetness>.35){faunaTracks.push({x:a.x,y:solidGaitSurface(a.x),at:Date.now()});if(faunaTracks.length>240)faunaTracks.shift();}}}else if(a.motion>.05){a.dir*=-1;a.target=a.x+a.dir*(25+rand()*65);a.until=Math.min(a.until,a.t+1+rand()*2);}
 
  }
 });
 worldOverlay(()=>{
  const ctx=r.context,cave=activeCave();
+ if(!cave)for(const q of faunaTracks){const age=(Date.now()-q.at)/1000;if(age>90||q.x<r.bounds.min.x||q.x>r.bounds.max.x)continue;ctx.fillStyle='rgba(55,47,39,'+(.3*(1-age/90))+')';for(const d of [-1,1]){ctx.beginPath();ctx.ellipse(q.x+d*2,q.y-.5,1.7,.7,d*.3,0,7);ctx.fill();}}
  for(const a of fauna.values()){
   if(a.x<r.bounds.min.x-40||a.x>r.bounds.max.x+40||!!a.cave!==!!cave)continue;
   const [speed,scale,color]=faunaTypes[a.k],w=canoeWater(a.x);let y=solidGaitSurface(a.x);
@@ -4220,7 +4233,7 @@ worldOverlay(()=>{
    eye(5,-9);oval(7.5,-7.5,.8,.6,dark);line([[6,-6],[10,-5]],light,.45);
   }else{
    const wolf=a.k==='wolf',ibex=a.k==='ibex',h=(wolf?10:ibex?16:19)-(a.posture||0)*(wolf?4:5),breath=Math.sin(a.t*2)*.35,bob=Math.sin(gait*2)*(.65+fast*1.5)*m+breath;
-   const headDrop=(!wolf&&a.state==='graze'?12+Math.sin(a.t*1.7)*2:wolf?(a.posture||0)*4:0)-(a.attention||0)*3;
+   const headDrop=(!wolf&&['graze','drink'].includes(a.state)?12+Math.sin(a.t*1.7)*2:wolf?(a.posture||0)*4:0)-(a.attention||0)*3;
    function leg(x,phase,far){const f=Math.sin(gait+phase)*m,lift=Math.max(0,Math.cos(gait+phase))*(3+fast*4)*m,hip=-h+3+bob,knee=x+f*(3+fast*2),foot=x+f*(5+fast*4);line([[x,hip],[knee,-h*.48],[foot,-lift]],far?shade:coat,wolf?2.6:2.2);line([[foot-1,-lift],[foot+1.4,-lift]],dark,1.5);}
    leg(-7,Math.PI,true);leg(7,fast*1.2,true);
    shape(shade,p=>{p.moveTo(-9,-h-2+bob);p.quadraticCurveTo(-15,-h+(wolf?7:-2)+step,-17,-h+(wolf?10:0)+step);p.quadraticCurveTo(-14,-h+3,-8,-h+2);});
