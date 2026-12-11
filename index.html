@@ -26,7 +26,7 @@
  #extraActions{--action-width:clamp(104px,17vw,146px);--action-height:36px;gap:4px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-height:calc(100dvh - 76px)}
  #extraActions .world-action{font-size:12px}
 }
-</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.179</span><header><h1>Archē</h1><small>v0.12.179 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.165"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
+</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.180</span><header><h1>Archē</h1><small>v0.12.180 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.165"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
  // Bound the cost of full-screen canvas passes on high-density displays.
  const budgetRatio=Math.sqrt(1250000/Math.max(1,width*height));
  return Math.min(dpr,Math.max(1,Math.min(1.75,Math.floor(budgetRatio*4)/4)));
@@ -223,6 +223,7 @@ function shoreExitFeet(p,groundAt,blend){
  });
 }
 function shoreVisualBody(body,transition){
+ const rest=restVisualBody(body);if(rest)return rest;
  const pickup=pickupVisualPose(body);if(pickup)return pickup;
  const previous=transition?.blend.parts.get(body);
  if(!previous)return body;
@@ -4134,6 +4135,7 @@ peers.set(p.id,{name:cleanPlayerName(p.name),seen:at,frames,meta:frames[0].meta}
   (gaitLean+facing*(landingFlex*.48+(human.plugin.scramble||0)*.48)+landingSway)*weight,crouch:ledgeGrip||tumble?0:crouchPose,flip:human.plugin.groundTravel?.flip?{angle:human.plugin.groundTravel.flip.angle}:null,recover:human.plugin.groundTravel?.recover?{angle:human.plugin.groundTravel.recover.angle,t:human.plugin.groundTravel.recover.t,duration:human.plugin.groundTravel.recover.duration}:null},pose:[human,...parts].map(body=>{const b=shoreVisualBody(body,transition);return [Math.round(b.position.x*2)/2,Math.round(b.position.y*2)/2,Math.round(b.angle*100)/100];})};const signature=JSON.stringify(payload);const now=Date.now();if(signature===lastPose&&now-lastSent<1500)return;lastPose=signature;lastSent=now;sent++;ch.send({type:'broadcast',event:'pose',payload})},poseInterval)}).catch(()=>{connectionStatus='Shared world: connection failed'})}
 // Each position belongs to an action, even when a different handler supplies it.
 const actionGroups=[
+ ['rest','Sit down','Stand up'],
  ['log','Pick up log','Put down log','Put down planks'],
  ['stack','Stack log','Stack planks'],
  ['axe','Cut into logs','Stop cutting'],
@@ -4159,6 +4161,7 @@ const actionGroups=[
 const worldActionSlots=new Map(actionGroups.flatMap(([icon,...labels],slot)=>
  labels.map(label=>[label,{icon,slot}])));
 const actionIconPaths={
+ rest:'M8 3A2 2 0 1 0 12 3A2 2 0 1 0 8 3M10 7L9 15L17 15L20 21M9 15L5 21M10 9L16 13',
  log:'M6 6H18Q22 6 22 12Q22 18 18 18H6M6 6C1 6 1 18 6 18C11 18 11 6 6 6M6 10C4 10 4 14 6 14C8 14 8 10 6 10',
  stack:'M3 13H21V17H3ZM6 7H18V11H6ZM5 19H19',
  axe:'M4 21L15 8M11 5L15 2Q20 3 21 9L16 11Z',
@@ -4195,6 +4198,40 @@ function updateWorldAction(button,label){
  button.style.setProperty('--wide-row',7-Math.floor(slot/3));
  button.style.setProperty('--wide-column',3-slot%3);
  button.style.setProperty('--action-icon',actionIcon(icon));
+}
+let restAmount=0,restWanted=false,restHuman=null;
+function canRest(){
+ const st=human?.plugin.groundTravel;
+ return !!human&&!!st&&!st.air&&!st.push&&!st.impact&&!st.crouchWalk&&!swimming&&!swimExit&&!climbing&&!ledgeGrip&&!canoeControl&&!held&&!heldLog&&!heldStone&&!heldBranches.length&&!heldPlanks.length&&!trunkDrag&&!pickupMotion&&!chopAction&&!cutAction&&!sawAction&&!ignition&&Math.abs(walk)<.08&&Math.abs(st.vx||0)<.35&&Math.abs(human.position.y+37-gaitRouteSurface(human.position.x))<5&&Math.abs(gaitRouteSurface(human.position.x+15)-gaitRouteSurface(human.position.x-15))<8;
+}
+const restButton=extraAction('Sit down',()=>{if(restWanted)restWanted=false;else if(canRest())restWanted=true;});
+Events.on(e,'afterUpdate',()=>{
+ if(restHuman!==human){restHuman=human;restWanted=false;restAmount=0;}
+ const eligible=canRest();if(!eligible)restWanted=false;
+ const dt=Math.min(.05,(e.timing.lastDelta||16.67)/1000);
+ restAmount=Math.max(0,Math.min(1,restAmount+(restWanted?1:-1)*dt*1.8));
+ if(!eligible)restAmount=0;
+ restButton.style.display=eligible?'block':'none';
+ updateWorldAction(restButton,restWanted?'Stand up':'Sit down');
+});
+function restVisualBody(body){
+ if(!restAmount||!human)return null;
+ const q=restAmount*restAmount*(3-2*restAmount),p=human.position,d=facing,dy=24,center={x:p.x-d*3,y:p.y+dy},floor=gaitRouteSurface(p.x);
+ const point=(x,y)=>({x:center.x+d*x,y:center.y+y});
+ const segment=(a,b)=>({position:{x:(a.x+b.x)/2,y:(a.y+b.y)/2},angle:Math.atan2(a.x-b.x,b.y-a.y)});
+ let target;
+ if(body===human)target={position:center,angle:0};
+ else if(body===anatomy[0])target={position:point(1,-17+Math.sin(e.timing.timestamp*.002)*.4),angle:d*.06};
+ else for(let i=0;i<2;i++){
+  const side=i?2:-2,H=point(side*.4,10),K=point(12+side,2),F={x:center.x+d*(20+side),y:floor-3},S=point(side,-8),E=point(5+side,4),W=point(12+side,3);
+  if(body===anatomy[3+i*2])target=segment(H,K);
+  if(body===anatomy[4+i*2])target=segment(K,F);
+  if(body===anatomy[1+i])target=segment(S,E);
+  if(body===forearms[i])target=segment(E,W);
+  if(body===hands[i])target={position:W,angle:0};
+ }
+ if(!target)return null;
+ return {position:{x:body.position.x+(target.position.x-body.position.x)*q,y:body.position.y+(target.position.y-body.position.y)*q},angle:body.angle+Math.atan2(Math.sin(target.angle-body.angle),Math.cos(target.angle-body.angle))*q,plugin:body.plugin};
 }
 for(const button of [...extraActions.children,interactionButton,fireButton,plankButton,stackButton,sawButton]){
  const display=button.style.display;
