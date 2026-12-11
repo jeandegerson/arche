@@ -70,7 +70,7 @@
           water=shelf;
           // Keep the beaches shallow and drop into a deeper offshore basin.
           const offshore=smooth(clamp((surface-shelf-14)/49,0,1));
-          surface+=offshore*(514+noise(x,1070,20)*64);
+          surface+=offshore*(1450+noise(x,1070,20)*260);
         }
         biome=water!==null?'sea':island>0?'island':'coast';
       }else{
