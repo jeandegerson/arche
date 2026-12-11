@@ -1,57 +1,32 @@
 <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no"><title>Archē</title><style>*{box-sizing:border-box}body{margin:0;background:#161b20;color:#eee;font:15px system-ui;overflow:hidden}canvas{display:block;touch-action:none;width:100vw;height:100dvh}header{position:fixed;top:env(safe-area-inset-top);left:16px;pointer-events:none}h1{font:32px Georgia;margin:12px 0 0}small{color:#aab5bf}nav{position:fixed;bottom:calc(12px + env(safe-area-inset-bottom));left:0;width:100%;display:flex;justify-content:center;gap:4px;flex-wrap:wrap}button{background:#29343d;color:white;border:1px solid #596873;border-radius:9px;padding:12px 7px;font:14px system-ui}nav{flex-direction:column;align-items:center;gap:6px;padding:0 8px}.tabs,.tools{display:flex;justify-content:center;gap:5px;flex-wrap:wrap}.tabs button{padding:7px 16px;font-size:12px}.tabs button[aria-pressed=true]{background:#627c78;color:#fff}.tools button{padding:10px 9px}.tools button[hidden]{display:none}html,body,canvas,button,nav,#humanControls,#walkPad,#walkPad *{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}html,body{overscroll-behavior:none;touch-action:none}button,nav,.tabs,.tools,#humanControls{touch-action:none}#walkPad,#walkPad *{touch-action:none} header{pointer-events:none;opacity:.65}header small{display:none}#labToggle{opacity:.55;font-size:11px;padding:7px 10px}#walkPad{opacity:.58}#walkPad:active{opacity:.9}#releaseHuman{opacity:.7}#releaseHuman:not(.holding){visibility:hidden}#soundToggle{position:fixed;top:calc(12px + env(safe-area-inset-top));right:65px;z-index:5;font-size:11px;opacity:.65;padding:7px 10px}#versionLabel{position:fixed;top:calc(10px + env(safe-area-inset-top));right:12px;color:#fff;opacity:.65;font:11px system-ui,sans-serif;pointer-events:none;z-index:6;text-shadow:0 1px 3px #000}#humanControls{left:calc(48px + env(safe-area-inset-left)) !important;bottom:calc(36px + env(safe-area-inset-bottom)) !important}
 #extraActions{
- --action-width:clamp(116px,20vw,174px);
- --action-height:clamp(32px,5.5dvh,44px);
- --action-gap:5px;
- position:fixed;right:calc(12px + env(safe-area-inset-right,0px));
+ --action-width:clamp(112px,24vw,174px);
+ --action-height:44px;
+ position:fixed;right:calc(8px + env(safe-area-inset-right,0px));
  bottom:calc(24px + env(safe-area-inset-bottom,0px));
  z-index:1000;pointer-events:none;
- display:grid;grid-template-columns:repeat(2,var(--action-width));
- grid-template-rows:repeat(11,var(--action-height));gap:var(--action-gap);
+ display:flex;flex-direction:column-reverse;align-items:stretch;gap:6px;
+ width:var(--action-width);max-height:calc(100dvh - 110px);
+ overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;
 }
 #extraActions .world-action{
- position:relative;inset:auto;width:100%;min-width:0;height:100%;margin:0;
- padding:3px 7px 3px 30px;box-sizing:border-box;pointer-events:auto;
- grid-row:var(--action-row);grid-column:var(--action-column);
- text-align:left;font:13px/1.12 system-ui;color:#f4eedf;
+ position:relative;inset:auto;width:100%;min-width:0;min-height:var(--action-height);margin:0;
+ flex:0 0 auto;padding:5px 7px 5px 28px;box-sizing:border-box;pointer-events:auto;
+ order:var(--action-order,99);
+ text-align:left;font:13px/1.15 system-ui;color:#f4eedf;
  background:rgb(36 50 55 / 50%);border:1px solid rgb(131 147 150 / 50%);border-radius:9px;
  touch-action:manipulation;
 }
 #extraActions .world-action::before{
- content:"";position:absolute;width:19px;height:19px;left:6px;top:50%;
+ content:"";position:absolute;width:16px;height:16px;left:6px;top:50%;
  transform:translateY(-50%);background:var(--action-icon) center/contain no-repeat;
 }
-#extraActions .world-action[data-duplicate]{visibility:hidden;pointer-events:none}
-@media(max-width:480px) and (orientation:portrait){
- #extraActions{
-  --action-width:clamp(60px,19.5vw,90px);
-  --action-height:clamp(30px,calc((100dvh - 132px) / 11),42px);
-  --action-gap:4px;
-  right:calc(8px + env(safe-area-inset-right,0px));
-  bottom:calc(24px + env(safe-area-inset-bottom,0px));
- }
- #extraActions .world-action{padding:2px 4px 2px 19px;font:11px/1.02 system-ui}
- #extraActions .world-action::before{width:12px;height:12px;left:4px}
-}
-@media(max-width:350px) and (orientation:portrait){
- #extraActions .world-action{padding:2px 4px;text-align:center}
- #extraActions .world-action::before{display:none}
-}
+#extraActions .world-action[data-duplicate]{display:none!important}
 @media(max-height:590px) and (orientation:landscape){
- #extraActions{
-  --action-width:clamp(91px,17vw,146px);
-  --action-height:clamp(30px,calc((100dvh - 95px) / 7),40px);
-  grid-template-columns:repeat(3,var(--action-width));
-  grid-template-rows:repeat(7,var(--action-height));
- }
- #extraActions .world-action{grid-row:var(--wide-row);grid-column:var(--wide-column);font-size:11px}
+ #extraActions{--action-width:clamp(104px,17vw,146px);--action-height:36px;gap:4px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-height:calc(100dvh - 76px)}
+ #extraActions .world-action{font-size:12px}
 }
-@media(max-height:590px) and (orientation:landscape) and (pointer:coarse){
- #extraActions{--action-width:clamp(70px,12.5vw,116px)}
- #extraActions .world-action{padding:2px 4px 2px 19px;font:11px/1.02 system-ui}
- #extraActions .world-action::before{width:12px;height:12px;left:4px}
-}
-</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.176</span><header><h1>Archē</h1><small>v0.12.176 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.165"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
+</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.177</span><header><h1>Archē</h1><small>v0.12.177 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.165"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
  // Bound the cost of full-screen canvas passes on high-density displays.
  const budgetRatio=Math.sqrt(1250000/Math.max(1,width*height));
  return Math.min(dpr,Math.max(1,Math.min(1.75,Math.floor(budgetRatio*4)/4)));
@@ -4207,7 +4182,7 @@ function updateWorldAction(button,label){
  if(!action)return;
  const {slot,icon}=action;
  button.dataset.actionSlot=slot;
- button.style.setProperty('--action-row',11-Math.floor(slot/2));
+ button.style.setProperty('--action-order',slot);
  button.style.setProperty('--action-column',2-slot%2);
  button.style.setProperty('--wide-row',7-Math.floor(slot/3));
  button.style.setProperty('--wide-column',3-slot%3);
