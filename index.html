@@ -51,7 +51,7 @@
  #extraActions .world-action{padding:2px 4px 2px 19px;font:11px/1.02 system-ui}
  #extraActions .world-action::before{width:12px;height:12px;left:4px}
 }
-</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.175</span><header><h1>Archē</h1><small>v0.12.175 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.165"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
+</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.176</span><header><h1>Archē</h1><small>v0.12.176 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.165"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
  // Bound the cost of full-screen canvas passes on high-density displays.
  const budgetRatio=Math.sqrt(1250000/Math.max(1,width*height));
  return Math.min(dpr,Math.max(1,Math.min(1.75,Math.floor(budgetRatio*4)/4)));
@@ -2292,6 +2292,7 @@ function objectRestPose(x,y,radius,route='surface'){
 // Persist the final resting pose; animate the release analytically on every client.
 function woodFallOffset(fall,now=Date.now()){
  if(!fall||!Number.isFinite(fall.height)||!Number.isFinite(fall.start))return 0;
+ if(fall.sink){const t=Math.max(0,(now-fall.start)/1000);return Math.max(0,fall.height-75*(t-.3*(1-Math.exp(-t/.3))));}
  if(fall.rise){const t=Math.max(0,(now-fall.start)/1000);return Math.max(0,fall.height-48*(t-.45*(1-Math.exp(-t/.45))));}
  const t=Math.max(0,(now-fall.start)/1000);
  return Math.max(0,fall.height-432*t*t);
@@ -2909,8 +2910,8 @@ function nearbyStone(size,piling=false){
  const piles=new Map();
  for(const [id,stone] of placedStones(p.x-47,p.x+47)){
   if(!selectionMatches('stone',id)||stone.route!==route||stone.size!==size||Math.abs(stone.x-p.x)>distance)continue;
-  const y=stoneFloor(stone.x,route);
-  if(!Number.isFinite(y)||Math.abs(y-(p.y+(swimming?0:30)))>25)continue;
+  const y=stoneFloor(stone.x,route)-stoneRadius(stone)*.5-woodFallOffset(stone.fall);
+  if(!Number.isFinite(y)||Math.abs(y-(p.y+(swimming?0:30)))>(swimming?38:25))continue;
   if(stone.pile)piles.set(stone.pile,(piles.get(stone.pile)||0)+1);
   const d=Math.abs(stone.x-p.x);
   if(d<distance||d===distance&&stone.pile&&stone.pile===best?.stone.pile){best={id,stone};distance=d;}
@@ -3016,12 +3017,12 @@ function putStone(pile){
   const target=pile?nearbyStone('small',true):null;
   if(pile&&!target)return;
   const pose=target?{x:target.stone.x,route:target.stone.route}:woodDropPose(
-   Math.max(12,Math.min(worldWidth-12,human.position.x+facing*19)),stoneRadius(stone));
+   Math.max(12,Math.min(worldWidth-12,(swimming?hands[0].position.x:human.position.x+facing*19))),stoneRadius(stone));
   if(!pose)return;
   const pileId=target?(target.stone.pile||target.id):null;
   if(target)stoneChanges.set(target.id,{...target.stone,pile:pileId});
   stoneChanges.set(heldStone,{...stone,x:pose.x,route:pose.route,pile:pileId,owner:null,until:0,
-   fall:pile?null:branchReleaseFall(swimming?hands[0].position:human.position,{y:stoneFloor(pose.x,pose.route)-stoneRadius(stone)})});
+   fall:pile?null:{height:Math.max(0,stoneFloor(pose.x,pose.route)-(swimming?hands[0].position.y:human.position.y)-stoneRadius(stone)*.5),start:Date.now(),sink:swimming}});
   heldStone=null;
  },true);
 }
@@ -3147,8 +3148,9 @@ function drawStone(ctx,stone,x,y,grounded=false,route=stone.route){
  const noise=n=>{const v=Math.sin(shape*9173.13+n*73.19)*43758.5453;return v-Math.floor(v);};
  const width=radius*(.78+noise(1)*.42),height=radius*(.72+noise(2)*.65);
  const left=x-width,right=x+width*(.72+noise(3)*.38);
- const floorAt=px=>{const f=grounded?stoneFloor(px,stone.route):y;return Number.isFinite(f)?f:y;};
- const embed=grounded?Math.max(1,radius*.12):0;
+ const floorAt=px=>{const f=grounded?stoneFloor(px,stone.route):y;return Number.isFinite(f)?Math.min(f,y+radius*.3):y;};
+ const submerged=grounded&&route==='surface'&&(canoeWater(x)?.depth??0)>radius;
+ const embed=grounded&&!submerged?Math.max(1,radius*.12):0;
  const baseL=floorAt(left),baseR=floorAt(right);
  const points=[{x:left,y:baseL+embed}];
  const count=4+Math.floor(noise(4)*3);
@@ -3182,7 +3184,7 @@ worldOverlay(()=>{
  for(const [id,stone] of placedStones(r.bounds.min.x-25,r.bounds.max.x+25)){
   if(stone.x<r.bounds.min.x-25||stone.x>r.bounds.max.x+25)continue;
   const y=stoneFloor(stone.x,stone.route);
-  if(!Number.isFinite(y)||y<r.bounds.min.y-40||y>r.bounds.max.y+100)continue;
+  if(!Number.isFinite(y)||y-woodFallOffset(stone.fall)<r.bounds.min.y-40||y-woodFallOffset(stone.fall)>r.bounds.max.y+100)continue;
   const i=stone.pile?(stacks.get(stone.pile)||0):0;
   if(stone.pile)stacks.set(stone.pile,i+1);
   const row=Math.floor(i/3),x=stone.x+(stone.pile?(i%3-1)*7+(row%2)*3:0);
