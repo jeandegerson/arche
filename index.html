@@ -51,7 +51,7 @@
  #extraActions .world-action{padding:2px 4px 2px 19px;font:11px/1.02 system-ui}
  #extraActions .world-action::before{width:12px;height:12px;left:4px}
 }
-</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.158</span><header><h1>Archē</h1><small>v0.12.158 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.112"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
+</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.159</span><header><h1>Archē</h1><small>v0.12.159 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.112"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
  // Bound the cost of full-screen canvas passes on high-density displays.
  const budgetRatio=Math.sqrt(2200000/Math.max(1,width*height));
  return Math.min(dpr,Math.max(1,Math.min(2,Math.floor(budgetRatio*4)/4)));
@@ -4215,23 +4215,40 @@ worldOverlay(()=>{
   function body(x,y,rx,ry){const g=ctx.createLinearGradient(0,y-ry,0,y+ry);g.addColorStop(0,light);g.addColorStop(.45,coat);g.addColorStop(1,shade);oval(x,y,rx,ry,g);}
   function eye(x,y){oval(x,y,.8,.8,lit('#24231f'));oval(x+.2,y-.25,.22,.22,light);}
   if(a.k==='gull'||a.k==='bat'){
-   const bat=a.k==='bat',f=a.state==='glide'?.12:Math.sin(a.t*(bat?15:6)),span=bat?13:17;
-   for(const side of [-1,1]){ctx.save();ctx.scale(side,1);ctx.rotate(f*.65*(side===1?1:.8));shape(side===1?coat:shade,p=>{p.moveTo(0,0);p.quadraticCurveTo(span*.45,-7,span,-4);if(bat){p.quadraticCurveTo(span*.7,0,span*.65,5);p.quadraticCurveTo(span*.4,1,span*.28,5);}else{p.quadraticCurveTo(span*.8,3,span*.5,4);p.lineTo(span*.25,3);}p.lineTo(0,2);});if(!bat)shape(dark,p=>{p.moveTo(span*.73,-5);p.lineTo(span,-4);p.quadraticCurveTo(span*.9,1,span*.72,2);});ctx.restore();}
-   body(0,0,5,2.6);oval(5,-1.4,2.5,2.1,coat);eye(6,-1.7);if(!bat)shape(lit('#c6a35b'),p=>{p.moveTo(7,-2);p.lineTo(11,-1);p.lineTo(7,0);});else line([[4,-3],[4,-6],[6,-3]],shade,1.4);
+   const bat=a.k==='bat',glide=a.state==='glide',f=Math.sin(a.t*(bat?23:10)),amp=glide?.08:1,span=bat?13:20;
+   const flap=f*amp,fold=(1-Math.cos(a.t*(bat?23:10)))*.5*amp;
+   ctx.rotate(Math.sin(a.t*2)*.045);
+   function wing(far){const c=far?shade:coat,wy=-flap*span*(far?.55:.85),wx=-span*.48+fold*4;
+    shape(c,p=>{p.moveTo(1,0);p.quadraticCurveTo(-3,-5,wx,wy*.55);p.lineTo(-span+fold*5,wy);
+    if(bat){p.quadraticCurveTo(-span*.68,wy*.7,-span*.65,wy*.25+4);p.quadraticCurveTo(-span*.45,wy*.15,-span*.32,5);p.quadraticCurveTo(-3,1,-3,3);}
+    else{p.quadraticCurveTo(-span*.78,wy+4,-span*.58,wy*.55+5);p.lineTo(-span*.4,wy*.4+4);p.lineTo(-3,3);}});
+    if(bat){for(const t of [.32,.65,1])line([[wx,wy*.55],[-span*t+fold*4,wy*t+3*(1-t)]],shade,.5);}
+    else{shape(dark,p=>{p.moveTo(-span+fold*5,wy);p.lineTo(-span*.72,wy*.7);p.lineTo(-span*.58,wy*.55+5);p.quadraticCurveTo(-span*.82,wy+4,-span+fold*5,wy);});}
+   }
+   wing(true);body(0,0,bat?4:6,bat?2.7:2.5);shape(shade,p=>{p.moveTo(-4,-1);p.lineTo(-10,0);p.lineTo(-5,2);});wing(false);
+   oval(5,-1.3,bat?2.4:3,2.2,coat);eye(6,-1.8);
+   if(bat){shape(coat,p=>{p.moveTo(3,-2);p.lineTo(3,-6);p.lineTo(5,-3);p.lineTo(7,-5);p.lineTo(7,-2);});}
+   else{shape(lit('#c6a35b'),p=>{p.moveTo(7,-2);p.lineTo(11,-1);p.lineTo(7,0);});}
   }else if(a.k==='fish'){
-   const f=Math.sin(gait*1.7)*2.3;ctx.rotate(Math.sin(a.t*2)*.09);
-   shape(shade,p=>{p.moveTo(-4,0);p.lineTo(-11,-4+f);p.lineTo(-9,f);p.lineTo(-11,4+f);});
-   body(0,0,7,3.2);shape(light,p=>{p.moveTo(-3,-2);p.lineTo(0,-5);p.lineTo(3,-2);});line([[-4,1],[3,1]],light,.55);line([[2,-2],[1,0],[2,2]],shade,.65);eye(4,-.8);
+   const phase=a.t*(4+8*m),tail=Math.sin(phase)*2.5*m,base=Math.sin(phase-.8)*.9*m;ctx.rotate(Math.sin(a.t*1.4)*.07);
+   shape(shade,p=>{p.moveTo(-5,base);p.quadraticCurveTo(-8,tail,-12,-4+tail);p.lineTo(-10,tail);p.lineTo(-12,4+tail);p.quadraticCurveTo(-8,tail,-5,base);});
+   shape(coat,p=>{p.moveTo(-7,base);p.bezierCurveTo(-3,-4,5,-4,8,0);p.bezierCurveTo(5,4,-3,4,-7,base);});
+   oval(1,1.4,5,1.3,light);shape(shade,p=>{p.moveTo(-3,-2);p.lineTo(0,-5);p.lineTo(3,-2);});oval(1,1,2.7,.7,shade,.5+Math.sin(phase)*.2);line([[3,-2],[2,0],[3,2]],shade,.6);eye(5,-.8);
   }else if(a.k==='turtle'){
-   const swim=!!w,flap=Math.sin(gait)*3;
-   for(const side of [-1,1]){oval(side*5,-1+flap*side,4,1.8,shade,side*.45+flap*.12);}
-   body(0,-4,10,5.5);for(const x of [-5,0,5]){line([[x-2,-6],[x,-8],[x+3,-6],[x+2,-3],[x-1,-2],[x-3,-4],[x-2,-6]],shade,.65);}
-   oval(9,-3,4,2.5,coat);eye(11,-3.7);if(!swim)line([[-6,-2],[-6+step*3,0],[5,-2],[5-step*3,0]],dark,1.5);
+   const swim=!!w,phase=a.t*(swim?4:3)*m;
+   function flipper(front,far){const x=front?6:-6,f=Math.sin(phase+(front?0:Math.PI)+(far?Math.PI:0))*m;
+    shape(far?shade:coat,p=>{p.moveTo(x,-3);p.quadraticCurveTo(x+(front?3:-2)+f*3,-1,x+(front?5:-4)+f*4,swim?4+f*3:0);p.quadraticCurveTo(x+f*2,swim?3:1,x-1,-2);});}
+   flipper(true,true);flipper(false,true);body(0,-4,10,5.5);oval(0,-.8,8,1.3,light);
+   for(const x of [-5,0,5])line([[x-2,-6],[x,-8],[x+3,-6],[x+2,-3],[x-1,-2],[x-3,-4],[x-2,-6]],shade,.65);
+   flipper(false,false);flipper(true,false);oval(10,-3+Math.sin(phase)*.35,3.7,2.3,coat);eye(12,-3.7);
   }else if(a.k==='rabbit'){
-   const hop=Math.max(0,Math.sin(gait))* (3+fast*5)*m;ctx.translate(0,-hop);
-   oval(-5,-2,5,2,shade,-step*.35);oval(4,-1,3,1.3,dark,step*.4);body(-2,-5,7,4.5);oval(-4,-4,4,3.5,coat);oval(-9,-5,2.5,2.3,light);
-   oval(4,-8,3.8,3.3,coat);for(const off of [-1,1]){const tilt=-.22+step*.2+off*.13;oval(3+off,-13,1.5,5,shade,tilt);oval(3+off,-13, .65,3.5,light,tilt);}
-   eye(5,-9);oval(7.5,-7.5,.8,.6,dark);line([[6,-6],[10,-5]],light,.45);
+   const c=((gait/(2*Math.PI))%1+1)%1,hop=Math.sin(Math.PI*Math.max(0,Math.min(1,(c-.22)/.62)))*(4+fast*5)*m,stretch=Math.sin(gait)*m;
+   ctx.translate(0,-hop);const hip=-5-stretch,shoulder=4+stretch;
+   function hind(far){const f=stretch*(far?.85:1),x=-6+f*5;oval(hip,-4,4.6,3.5,far?shade:coat,-.35);line([[hip,-4],[x,-2],[x-3-f*2,0]],far?shade:coat,2.5);}
+   function fore(far){const f=stretch*(far?.8:1);line([[shoulder,-5],[shoulder+f*2,-2],[shoulder+f*5,0]],far?shade:coat,1.7);}
+   hind(true);fore(true);body(-1,-5,7+stretch*1.4,4.5-stretch*.5);hind(false);fore(false);oval(-9-stretch,-5,2.2,2,light);
+   oval(5+stretch,-8,3.7,3,coat);for(const off of [-1,1]){const tilt=-.35-stretch*.35+off*.13;oval(4+off+stretch,-13,1.35,5,shade,tilt);oval(4+off+stretch,-13,.6,3.5,light,tilt);}
+   eye(6+stretch,-9);oval(8+stretch,-7.5,.8,.6,dark);
   }else if(a.k==='deer'){
    const alert=a.attention||0,feed=['graze','drink'].includes(a.state),run=fast,rest=a.posture||0;a.renderFeed=(a.renderFeed||0)+((feed?1:0)-(a.renderFeed||0))*(1-Math.exp(-rdt*3));
    // Cervid lateral walk, diagonal trot, asymmetrical gallop.
@@ -4267,17 +4284,22 @@ worldOverlay(()=>{
    if(Math.floor(a.home/13)%3===0){for(const d of [-1,1]){const x=headX+d;line([[x,headY-2],[x-2,headY-8],[x-5,headY-13]],dark,1);line([[x-2,headY-8],[x+2,headY-12]],dark,.8);line([[x-4,headY-11],[x-7,headY-11]],dark,.8);}}
    deerLeg(true,false);deerLeg(false,false);
   }else{
-   const wolf=a.k==='wolf',ibex=a.k==='ibex',h=(wolf?10:ibex?16:19)-(a.posture||0)*(wolf?4:5),breath=Math.sin(a.t*2)*.35,bob=Math.sin(gait*2)*(.65+fast*1.5)*m+breath;
-   const headDrop=(!wolf&&['graze','drink'].includes(a.state)?12+Math.sin(a.t*1.7)*2:wolf?(a.posture||0)*4:0)-(a.attention||0)*3;
-   function leg(x,phase,far){const f=Math.sin(gait+phase)*m,lift=Math.max(0,Math.cos(gait+phase))*(3+fast*4)*m,hip=-h+3+bob,knee=x+f*(3+fast*2),foot=x+f*(5+fast*4);line([[x,hip],[knee,-h*.48],[foot,-lift]],far?shade:coat,wolf?2.6:2.2);line([[foot-1,-lift],[foot+1.4,-lift]],dark,1.5);}
-   leg(-7,Math.PI,true);leg(7,fast*1.2,true);
-   shape(shade,p=>{p.moveTo(-9,-h-2+bob);p.quadraticCurveTo(-15,-h+(wolf?7:-2)+step,-17,-h+(wolf?10:0)+step);p.quadraticCurveTo(-14,-h+3,-8,-h+2);});
-   body(0,-h+bob,wolf?12:11,wolf?5.4:6);oval(1,-h+3+bob,8,2.1,light);for(let z=0;z<9;z++){const xx=-8+z*2;line([[xx,-h-2+bob],[xx+1.8,-h-.7+bob]],z%2?coat:light,.45);}if(wolf){shape(shade,p=>{p.moveTo(-3,-h-4+bob);p.lineTo(5,-h-6+bob);p.lineTo(8,-h-2+bob);p.lineTo(1,-h+bob);});}
-   shape(coat,p=>{p.moveTo(5,-h+3+bob);p.quadraticCurveTo(7,-h-5,10,-h-9+headDrop);p.lineTo(15,-h-7+headDrop);p.quadraticCurveTo(10,-h+1,9,-h+4);});
-   const hy=-h-8+headDrop+bob;oval(12,hy,4.6,3.1,coat);oval(15.5,hy+1,3,1.8,light);oval(18,hy+.7,1,.9,dark);eye(13,hy-1);
-   if(wolf){shape(shade,p=>{p.moveTo(9,hy-1);p.lineTo(9,hy-7);p.lineTo(13,hy-3);});shape(coat,p=>{p.moveTo(13,hy-2);p.lineTo(14,hy-6);p.lineTo(16,hy-2);});}
-   else{oval(9,hy-2,3,1.3,light,-.5);if(ibex){ctx.strokeStyle=dark;ctx.lineWidth=2.2;ctx.beginPath();ctx.moveTo(11,hy-3);ctx.bezierCurveTo(9,hy-13,1,hy-14,2,hy-7);ctx.stroke();}else{line([[11,hy-3],[9,hy-10],[5,hy-15]],dark,1.25);line([[9,hy-10],[12,hy-15]],dark,1);line([[7,hy-12],[3,hy-11]],dark,1);}}
-   leg(-7,0,false);leg(7,Math.PI+fast*1.2,false);
+   const wolf=a.k==='wolf',h=(wolf?12:15)-(a.posture||0)*4,run=fast,cycle=((gait/(2*Math.PI))%1+1)%1;
+   const bob=Math.sin(gait*2)*.5*m-Math.max(0,Math.sin(gait))*run*2*m,pitch=Math.sin(gait)*run*m;
+   const feed=['graze','drink'].includes(a.state);a.renderFeed=(a.renderFeed||0)+((feed?1:0)-(a.renderFeed||0))*(1-Math.exp(-rdt*3));
+   function leg(hind,far){const x=hind?-8:8,phase=hind?(far?.5:0):(far?.75:.25),c=((cycle-phase*(1-run*.6))%1+1)%1,stance=.65-run*.3,stride=(wolf?10:8)*m*(1+run*.4);
+    let fx,fy;if(c<stance){fx=stride*(.5-c/stance);fy=0;}else{const u=(c-stance)/(1-stance);fx=stride*(u*u*(3-2*u)-.5);fy=-Math.sin(Math.PI*u)*(3+run*5)*m;}
+    const hy=-h+bob+(hind?-pitch:pitch),kx=x+(hind?3:-2)+fx*.3,ky=hy+5,ax=x+fx+(hind?-2:0),ay=fy-4,c1=far?shade:coat;
+    shape(c1,p=>{p.moveTo(x-2.5,hy-2);p.quadraticCurveTo(x+3,hy-2,kx+1.2,ky);p.lineTo(kx-1.2,ky);p.quadraticCurveTo(x-3,hy+3,x-2.5,hy-2);});line([[kx,ky],[ax,ay],[x+fx,fy-1]],c1,1.6);line([[x+fx-1,fy],[x+fx+1.4,fy]],dark,wolf?2:1.5);}
+   leg(true,true);leg(false,true);
+   shape(shade,p=>{p.moveTo(-10,-h-1+bob);p.quadraticCurveTo(-17,-h+(wolf?5:-3)+step,-19,-h+(wolf?11:-2)+step);p.quadraticCurveTo(-14,-h+4,-9,-h+2);});
+   body(0,-h+bob,wolf?12:11,wolf?4.7:5.8);oval(-8,-h+bob,4,4,coat);oval(8,-h+bob,4,4.5,coat);oval(1,-h+3+bob,7,1.5,light);
+   const hy=-h-(wolf?4:7)+a.renderFeed*13+bob+(a.posture||0)*2,hx=wolf?14:12;
+   shape(coat,p=>{p.moveTo(5,-h+3+bob);p.quadraticCurveTo(8,-h-5,hx-3,hy-2);p.lineTo(hx+2,hy+2);p.quadraticCurveTo(12,-h+3,8,-h+4);});
+   oval(hx,hy,4.3,3,coat);oval(hx+4,hy+1,wolf?3.5:2.5,1.7,light);oval(hx+6,hy+1,.8,.8,dark);eye(hx+1,hy-1);
+   if(wolf){shape(shade,p=>{p.moveTo(hx-4,hy-1);p.lineTo(hx-4,hy-7);p.lineTo(hx,hy-3);});shape(coat,p=>{p.moveTo(hx,hy-2);p.lineTo(hx+1,hy-6);p.lineTo(hx+3,hy-2);});}
+   else{oval(hx-3,hy-2,3,1.2,light,-.5);for(const off of [1,-1]){ctx.strokeStyle=off===1?shade:dark;ctx.lineWidth=2.2;ctx.beginPath();ctx.moveTo(hx+off,hy-2);ctx.bezierCurveTo(hx+off-1,hy-12,hx-10+off,hy-15,hx-10+off,hy-6);ctx.stroke();}line([[hx+2,hy+3],[hx,hy+6]],shade,1.2);}
+   leg(true,false);leg(false,false);
   }
   ctx.restore();
  }
