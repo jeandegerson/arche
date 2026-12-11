@@ -26,7 +26,7 @@
  #extraActions{--action-width:clamp(104px,17vw,146px);--action-height:36px;gap:4px;bottom:calc(12px + env(safe-area-inset-bottom,0px));max-height:calc(100dvh - 76px)}
  #extraActions .world-action{font-size:12px}
 }
-</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.188</span><header><h1>Archē</h1><small>v0.12.188 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.165"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
+</style></head><body><canvas id="world"></canvas><span id="versionLabel">v0.12.189</span><header><h1>Archē</h1><small>v0.12.189 · Explore the world</small></header><button id="labToggle" hidden style="display:none;position:fixed;right:12px;top:calc(12px + env(safe-area-inset-top));z-index:5">Lab</button><button id="soundToggle" hidden style="display:none" aria-pressed="false">Sound off</button><nav style="display:none"><div class="tabs" role="group" aria-label="Tool categories"><button data-tab="matter" aria-pressed="true">Matter</button><button data-tab="build" aria-pressed="false">Build</button><button data-tab="world" aria-pressed="false">World</button></div><div class="tools"><button id="box">Box</button><button id="ball">Ball</button><button id="pin">Pin</button><button id="water">Water</button><button id="rope">Rope</button><button id="human">Human: Off</button><button id="geology">Ground: Off</button><button id="wind">Wind: Calm</button><button id="air">Air: Hide</button><button id="gravity" aria-label="Change gravity">Gravity: 1g</button><button id="material">Wood</button><button id="size">Size: M</button><button id="seed">Plant: Off</button><button id="dig">Dig: Off</button><button id="cold">Cold: Off</button><button id="heat">Heat: Off</button><button id="insert">Insert: Off</button><button id="drill">Drill: Off</button><button id="cut">Cut: Off</button><button id="link">Link: Off</button><button id="motor">Motor: Off</button><button id="terrain">Terrain: Off</button><button id="pause">Pause</button><button id="reset">Reset</button></div></nav><div id="humanControls" hidden style="position:fixed;bottom:calc(20px + env(safe-area-inset-bottom));left:12px;right:12px;display:none;justify-content:space-between;pointer-events:none"><div style="display:flex;gap:6px;pointer-events:auto"><div id="walkPad" role="group" aria-label="Move sideways to walk or upward to climb" style="width:116px;height:116px;border-radius:58px;background:#29343dcc;border:1px solid #83939c;touch-action:none;position:relative;display:flex;align-items:center;justify-content:space-around;user-select:none"><span>◀</span><span style="position:absolute;top:8px">▲</span><span>▶</span><div id="walkKnob" style="position:absolute;left:38px;top:38px;width:40px;height:40px;border-radius:50%;background:#9aafa9;pointer-events:none"></div></div></div><div style="display:flex;gap:6px;pointer-events:auto"><button id="jumpHuman" hidden>Step ↑</button><button id="handSelect" hidden>Hand: R</button><button id="releaseHuman">Release</button></div></div><script src="geology-experimental.js?v=19"></script><script src="world.js?v=0.12.165"></script><script src="https://cdn.jsdelivr.net/npm/matter-js@0.20.0/build/matter.min.js"></script><script>const {Engine,Render,Runner,Bodies,Composite,Mouse,MouseConstraint,Body,Constraint,Query,Events}=Matter;const e=Engine.create();e.positionIterations=10;e.constraintIterations=6;e.velocityIterations=8;const c=document.querySelector('canvas');const r=Render.create({canvas:c,engine:e,options:{width:innerWidth,height:innerHeight,wireframes:false,background:'#161b20',pixelRatio:scenePixelRatio(innerWidth,innerHeight)}});function scenePixelRatio(width,height,dpr=devicePixelRatio){
  // Bound the cost of full-screen canvas passes on high-density displays.
  const budgetRatio=Math.sqrt(1250000/Math.max(1,width*height));
  return Math.min(dpr,Math.max(1,Math.min(1.75,Math.floor(budgetRatio*4)/4)));
@@ -2232,7 +2232,8 @@ function trunkPose(q,dir){
  const pose={x,angle:Math.atan2(right-left,length*.84)-Math.PI/2,length,width};
  return {...pose,y:trunkRestHeight(pose)};
 }
-const visibleLogs=[],visiblePlanks=[],branches=new Map();const heldBranches=[];function spawnBranches(q,dir,restore){const {type:species,size}=treeTraits(q),n=(size<105?1:size<145?2:3)+(landscapeNoise(q.x+991)>.5?1:0);for(let i=0;i<n;i++){const id='branch-'+Math.round(q.x*1000)+'-'+i;if(branches.has(id)||woodConsumed.has(id))continue;const x=Math.max(12,Math.min(worldWidth-12,q.x+dir*size*(.65+landscapeNoise(q.x+i*17+999)*.55))),y=solidGaitSurface(x)-3;branches.set(id,{id,x,y,species,angle:(landscapeNoise(q.x+i+1234)-.5)*.6,owner:null,until:0,bounce:restore?0:1})}}let heldLog=null,sawAction=null;let woodClient=null,woodChannel=null,woodRevision=-1,woodBusy=false,woodReady=false;const woodOwner=(()=>{try{const id=localStorage.getItem('arche-wood-owner')||crypto.randomUUID();localStorage.setItem('arche-wood-owner',id);return id}catch{return crypto.randomUUID()}})(),woodConsumed=new Set();function woodId(q){return q.plugin?.woodLog?.id||q.id}function woodSnapshot(){const items={};for(const q of [...visibleLogs,...visiblePlanks]){const log=!!q.plugin?.woodLog,p=log?q.position:q,held=q===heldLog||heldPlanks.includes(q),remote=q.remoteWood;items[woodId(q)]={kind:log?'log':'plank',species:log?q.plugin.woodLog.species:q.species,x:Math.round(p.x*10)/10,y:Math.round(p.y*10)/10,angle:log?q.angle:0,route:q.route,fall:!held&&woodFallOffset(q.fall)>0?q.fall:null,pile:q.pile?{route:q.pile.route||q.route,id:q.pile.sharedId||(q.pile.sharedId=crypto.randomUUID()),x:q.pile.x,y:q.pile.y,order:q.pile.items.indexOf(q)}:null,owner:held?woodOwner:remote?.owner||null,until:held?Date.now()+45000:remote?.until||0}}return {items,trunks:Object.fromEntries(trunkMoves),stones:Object.fromEntries(stoneChanges),canoes:Object.fromEntries(canoes),branches:[...branches.values()].map(b=>({id:b.id,x:b.x,y:b.y,species:b.species,angle:b.angle,route:b.route,fall:woodFallOffset(b.fall)>0?b.fall:null,packed:!!b.packed,owner:heldBranches.includes(b)?woodOwner:b.owner,until:heldBranches.includes(b)?Date.now()+45000:b.until})),consumed:[...woodConsumed],fires:logfires.filter(f=>fireStage(f)!=='gone')}}function applyWoodSnapshot(state){loadStones(state.stones);loadCanoes(state.canoes);loadTrunkMoves(state.trunks);heldBranches.length=0;for(const b of branches.values()){b.owner=null;b.until=0}for(const id of state.consumed||[])branches.delete(id);for(const v of state.branches||[]){if((state.consumed||[]).includes(v.id))continue;if(!v.id||!Number.isFinite(v.x)||!Number.isFinite(v.y))continue;let species=Object.prototype.hasOwnProperty.call(timberColors,v.species)?v.species:branches.get(v.id)?.species;
+const visibleLogs=[],visiblePlanks=[],branches=new Map();const heldBranches=[];function spawnBranches(q,dir,restore){const {type:species,size}=treeTraits(q),n=(size<105?1:size<145?2:3)+(landscapeNoise(q.x+991)>.5?1:0);for(let i=0;i<n;i++){const id='branch-'+Math.round(q.x*1000)+'-'+i;if(branches.has(id)||woodConsumed.has(id))continue;const x=Math.max(12,Math.min(worldWidth-12,q.x+dir*size*(.65+landscapeNoise(q.x+i*17+999)*.55))),y=solidGaitSurface(x)-3;branches.set(id,{id,x,y,species,angle:(landscapeNoise(q.x+i+1234)-.5)*.6,owner:null,until:0,bounce:restore?0:1})}}let heldLog=null,sawAction=null;let woodClient=null,woodChannel=null,woodRevision=-1,woodBusy=false,woodReady=false;const woodOwner=(()=>{try{const id=localStorage.getItem('arche-wood-owner')||crypto.randomUUID();localStorage.setItem('arche-wood-owner',id);return id}catch{return crypto.randomUUID()}})(),woodConsumed=new Set();function woodId(q){return q.plugin?.woodLog?.id||q.id}const herbChanges=new Map();
+function woodSnapshot(){const items={};for(const q of [...visibleLogs,...visiblePlanks]){const log=!!q.plugin?.woodLog,p=log?q.position:q,held=q===heldLog||heldPlanks.includes(q),remote=q.remoteWood;items[woodId(q)]={kind:log?'log':'plank',species:log?q.plugin.woodLog.species:q.species,x:Math.round(p.x*10)/10,y:Math.round(p.y*10)/10,angle:log?q.angle:0,route:q.route,fall:!held&&woodFallOffset(q.fall)>0?q.fall:null,pile:q.pile?{route:q.pile.route||q.route,id:q.pile.sharedId||(q.pile.sharedId=crypto.randomUUID()),x:q.pile.x,y:q.pile.y,order:q.pile.items.indexOf(q)}:null,owner:held?woodOwner:remote?.owner||null,until:held?Date.now()+45000:remote?.until||0}}return {items,herbs:Object.fromEntries(herbChanges),trunks:Object.fromEntries(trunkMoves),stones:Object.fromEntries(stoneChanges),canoes:Object.fromEntries(canoes),branches:[...branches.values()].map(b=>({id:b.id,x:b.x,y:b.y,species:b.species,angle:b.angle,route:b.route,fall:woodFallOffset(b.fall)>0?b.fall:null,packed:!!b.packed,owner:heldBranches.includes(b)?woodOwner:b.owner,until:heldBranches.includes(b)?Date.now()+45000:b.until})),consumed:[...woodConsumed],fires:logfires.filter(f=>fireStage(f)!=='gone')}}function applyWoodSnapshot(state){herbChanges.clear();for(const [id,q] of Object.entries(state.herbs||{}))if(/^herb-\d+$/.test(id)&&q&&Object.hasOwn(herbTypes,q.kind)&&Number.isFinite(q.x))herbChanges.set(id,q);loadStones(state.stones);loadCanoes(state.canoes);loadTrunkMoves(state.trunks);heldBranches.length=0;for(const b of branches.values()){b.owner=null;b.until=0}for(const id of state.consumed||[])branches.delete(id);for(const v of state.branches||[]){if((state.consumed||[]).includes(v.id))continue;if(!v.id||!Number.isFinite(v.x)||!Number.isFinite(v.y))continue;let species=Object.prototype.hasOwnProperty.call(timberColors,v.species)?v.species:branches.get(v.id)?.species;
 if(!species){
  const origin=/^branch-(\d+)-\d+$/.exec(v.id);
  if(origin){
@@ -2346,7 +2347,7 @@ function canAddToBundle(kind){
 }
 const backpackLimit=8,packUntil=8640000000000000;
 function backpackItems(){
- return [...[...stoneChanges].filter(([id,q])=>q.packed&&q.owner===woodOwner).map(([id,q])=>({id,kind:'stone',q})),...[...branches.values()].filter(q=>q.packed&&q.owner===woodOwner).map(q=>({id:q.id,kind:'branch',q}))];
+ return [...[...herbChanges].filter(([id,q])=>q.owner===woodOwner).map(([id,q])=>({id,kind:'herb',q})),...[...stoneChanges].filter(([id,q])=>q.packed&&q.owner===woodOwner).map(([id,q])=>({id,kind:'stone',q})),...[...branches.values()].filter(q=>q.packed&&q.owner===woodOwner).map(q=>({id:q.id,kind:'branch',q}))];
 }
 function packHeld(){
  woodAction(()=>{
@@ -2357,6 +2358,7 @@ function packHeld(){
  },true);
 }
 function unpackItem(id,kind){
+ if(kind==='herb'){woodAction(()=>{const q=herbChanges.get(id);if(human&&q?.owner===woodOwner&&objectRoute()==='surface'&&!swimming){q.owner=null;q.x=human.position.x+facing*12;}},true);return;}
  woodAction(()=>{
   if(!human||trunkDrag||heldStone||heldLog||heldPlanks.length||heldBranches.length||held||canoeControl)return;
   const item=backpackItems().find(q=>q.id===id&&q.kind===kind);if(!item)return;
@@ -3736,7 +3738,7 @@ function renderBackpack(){
  const sig=items.map(q=>q.kind+q.id).join('|');if(sig===bagSignature&&bagPanel.childNodes.length)return;bagSignature=sig;
  bagPanel.replaceChildren();const heading=document.createElement('div');heading.textContent='Backpack · '+label;heading.style.marginBottom='8px';bagPanel.append(heading);
  const grid=document.createElement('div');grid.style.cssText='display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px';bagPanel.append(grid);
- for(let i=0;i<backpackLimit;i++){const item=items[i],b=document.createElement('button');b.style.cssText='aspect-ratio:1;min-width:0;padding:3px;background:linear-gradient(145deg,#423b30,#292720);border:1px solid #76664d;border-radius:5px;color:#eee;touch-action:manipulation';b.disabled=!item;b.setAttribute('aria-label',item?'Take '+item.kind:'Empty slot');if(item){b.innerHTML=bagIcon(item.kind);b.onclick=()=>unpackItem(item.id,item.kind);}grid.append(b);}
+ for(let i=0;i<backpackLimit;i++){const item=items[i],b=document.createElement('button');b.style.cssText='aspect-ratio:1;min-width:0;padding:3px;background:linear-gradient(145deg,#423b30,#292720);border:1px solid #76664d;border-radius:5px;color:#eee;touch-action:manipulation';b.disabled=!item;b.setAttribute('aria-label',item?'Take '+item.kind:'Empty slot');if(item){b.innerHTML=item.kind==='herb'?herbIcon(item.q.kind):bagIcon(item.kind);if(item.kind==='herb'){b.title=herbTypes[item.q.kind][0]+' · tap to place';b.setAttribute('aria-label',b.title);}b.onclick=()=>unpackItem(item.id,item.kind);}grid.append(b);}
  const note=document.createElement('div');note.textContent=items.length?'Tap an object to take it.':'Empty';note.style.cssText='font-size:11px;color:#b8ad97;margin-top:8px';bagPanel.append(note);
 }
 Events.on(e,'afterUpdate',()=>{packButton.style.display=human&&backpackItems().length<backpackLimit&&(heldBranches.length||heldStone&&!stoneChanges.get(heldStone)?.flat)?'block':'none';renderBackpack();});
@@ -4144,6 +4146,7 @@ peers.set(p.id,{name:cleanPlayerName(p.name),seen:at,frames,meta:frames[0].meta}
   (gaitLean+facing*(landingFlex*.48+(human.plugin.scramble||0)*.48)+landingSway)*weight,crouch:ledgeGrip||tumble?0:crouchPose*(1-restAmount),flip:human.plugin.groundTravel?.flip?{angle:human.plugin.groundTravel.flip.angle}:null,recover:human.plugin.groundTravel?.recover?{angle:human.plugin.groundTravel.recover.angle,t:human.plugin.groundTravel.recover.t,duration:human.plugin.groundTravel.recover.duration}:null},pose:[human,...parts].map(body=>{const b=shoreVisualBody(body,transition);return [Math.round(b.position.x*2)/2,Math.round(b.position.y*2)/2,Math.round(b.angle*100)/100];})};const signature=JSON.stringify(payload);const now=Date.now();if(signature===lastPose&&now-lastSent<1500)return;lastPose=signature;lastSent=now;sent++;ch.send({type:'broadcast',event:'pose',payload})},poseInterval)}).catch(()=>{connectionStatus='Shared world: connection failed'})}
 // Each position belongs to an action, even when a different handler supplies it.
 const actionGroups=[
+ ['branch','Gather plant'],
  ['rest','Sit down'],
  ['log','Pick up log','Put down log','Put down planks'],
  ['stack','Stack log','Stack planks'],
@@ -4212,6 +4215,7 @@ let restAmount=0,restWanted=false,restHuman=null;
 function restDownGesture(){return crouchGesture(rawPadX,padY);}
 function canRest(){return !!human&&!swimming&&!canoeControl&&!heldLog&&!heldStone&&!heldBranches.length&&!heldPlanks.length&&!trunkDrag;}
 let restOfferUntil=0;
+const herbButton=extraAction('Gather plant',()=>{const q=selectedHerb();if(!q)return;woodAction(()=>{const current=selectedHerb();if(!current||backpackItems().length>=backpackLimit)return;herbChanges.set(current.id,{kind:current.kind,x:current.x,owner:woodOwner});worldSelected=null;},true);});
 const restButton=extraAction('Sit down',()=>{});
 function sitImmediately(ev){
  ev.preventDefault();ev.stopPropagation();
@@ -4274,12 +4278,13 @@ Events.on(e,'afterUpdate',()=>{
 
 // Explicit world selection; action availability remains governed by existing reach and ownership rules.
 var worldSelected=null;
-function selectionKey(kind,q){if(kind==='tree')return q.x;if(kind==='trunk')return trunkKey(q);if(kind==='log')return q.plugin?.woodLog?.id??q;if(kind==='plank'||kind==='branch'||kind==='fire')return q.id??q;return q;}
+function selectionKey(kind,q){if(kind==='herb')return q.id??q;if(kind==='tree')return q.x;if(kind==='trunk')return trunkKey(q);if(kind==='log')return q.plugin?.woodLog?.id??q;if(kind==='plank'||kind==='branch'||kind==='fire')return q.id??q;return q;}
 function selectionAllows(kind){return !worldSelected||worldSelected.kind===kind;}
 function selectionMatches(kind,q){return !worldSelected||(worldSelected.kind===kind&&worldSelected.key===selectionKey(kind,q));}
 function selectionCandidates(p){
  const out=[],route=objectRoute();
  const add=(kind,q,x,y,rx=12,ry=12)=>{if(!Number.isFinite(x)||!Number.isFinite(y))return;const d=Math.hypot((p.x-x)/rx,(p.y-y)/ry);if(d<=1.3)out.push({kind,key:selectionKey(kind,q),x,y,rx,ry,d});};
+ if(route==='surface')for(const q of herbsIn(p.x-30,p.x+30))add('herb',q,q.x,q.y-q.h*.45,12,q.h*.65+5);
  for(const q of [...scenicTrees,...plants])if(!choppedTrees.has(q.x)&&route==='surface')add('tree',q,q.x,q.y-(q.size||56)*.4,15,(q.size||56)*.65);
  for(const b of woodTrunks.values())if(!canoes.has(trunkKey(b))&&!trunkReserved(b)){const dx=p.x-b.position.x,dy=p.y-b.position.y,ax=-Math.sin(b.angle),ay=Math.cos(b.angle),at=Math.max(-b.plugin.wood.length/2,Math.min(b.plugin.wood.length/2,dx*ax+dy*ay));add('trunk',b,b.position.x+ax*at,b.position.y+ay*at,12,12);}
  for(const b of visibleLogs)if(b!==heldLog&&!b.remoteWood&&(b.route||'surface')===route){const q=looseObjectPose(b,'log');add('log',b,q.x,q.y,15,9);}
@@ -4295,7 +4300,7 @@ c.addEventListener('pointerdown',ev=>{
  if(!human||cutting||drilling||digging||planting||linkMode||motorMode||terrainMode||inserting)return;
  const p=cutPoint(ev),hit=selectionCandidates(p)[0];worldSelected=hit&&Math.abs(hit.x-human.position.x)<120&&!(worldSelected?.kind===hit.kind&&worldSelected.key===hit.key)?hit:null;
 },true);
-const contextualButtons=[...extraActions.children].filter(button=>button!==restButton);
+const contextualButtons=[...extraActions.children].filter(button=>button!==restButton&&button!==herbButton);
 Events.on(e,'afterUpdate',()=>{
  if(worldSelected&&(!human||Math.abs(worldSelected.x-human.position.x)>125))worldSelected=null;
  const busy=!!(heldLog||heldPlanks.length||heldBranches.length||heldStone||trunkDrag||canoeControl||chopAction||cutAction||sawAction||canoeWork||miningStone||ignition);
@@ -4709,4 +4714,53 @@ worldOverlay(()=>{
   }
  }
 });
+
+const herbTypes={
+ marram:['Marram grass','#89916a','#c2b68a','grass',20],
+ lavender:['Sea lavender','#72856a','#a69abf','flower',19],
+ fern:['Fern','#52784c','#8ba16a','fern',25],
+ orchid:['Wild orchid','#68834e','#d9a6bc','flower',23],
+ aloe:['Aloe','#718e69','#a5b48a','rosette',23],
+ heather:['Heather','#637753','#b08aa5','shrub',18],
+ bilberry:['Bilberry','#526e48','#52618b','berry',16],
+ edelweiss:['Edelweiss','#82917a','#eee8cc','flower',12],
+ gentian:['Gentian','#647e51','#6d88c4','flower',15],
+ yarrow:['Yarrow','#758b50','#e3dfba','flower',23],
+ poppy:['Poppy','#6c864d','#bd5141','flower',22],
+ flax:['Wild flax','#81925c','#8aa8c8','flower',24],
+ nettle:['Nettle','#507347','#92a86b','fern',24],
+ strawberry:['Wild strawberry','#597c48','#c34d40','berry',13],
+ reed:['Reed','#88905c','#a38b60','grass',32],
+ cactus:['Small cactus','#64855c','#d5a77b','cactus',26],
+ sage:['Desert sage','#92977d','#b8a8bc','shrub',17],
+ saltwort:['Saltwort','#8a9b79','#c1c9a2','rosette',12]
+};
+const herbHabitats={coast:['marram','lavender','saltwort'],dunes:['marram','saltwort','sage'],island:['fern','orchid','aloe'],conifer:['fern','heather','bilberry'],alpine:['edelweiss','gentian','heather'],plains:['yarrow','poppy','flax'],grassland:['yarrow','poppy','flax'],steppe:['flax','sage','yarrow'],woodland:['fern','nettle','strawberry','bilberry'],desert:['cactus','sage'],oasis:['reed','aloe','fern'],marsh:['reed','nettle'],salt:['saltwort']};
+function herbsIn(lo,hi){
+ const out=[],span=58;
+ for(let n=Math.max(0,Math.floor(lo/span)-1);n<=Math.min(Math.floor(worldWidth/span),Math.ceil(hi/span)+1);n++){
+  const id='herb-'+n;if(herbChanges.has(id))continue;
+  const x=n*span+8+landscapeNoise(n+81231)*42;if(x<lo||x>hi||x>worldWidth-10)continue;
+  const sample=archeWorld.sample(x),types=herbHabitats[sample.biome];if(!types||sample.wet||landscapeNoise(n+81371)>.62||Math.abs(solidGaitSurface(x+5)-solidGaitSurface(x-5))>9)continue;
+  const kind=types[Math.floor(landscapeNoise(n+81517)*types.length)%types.length];
+  out.push({id,x,y:solidGaitSurface(x),kind,h:herbTypes[kind][4]*(.75+landscapeNoise(n+81619)*.5)});
+ }
+ for(const [id,q] of herbChanges)if(!q.owner&&q.x>=lo&&q.x<=hi)out.push({id,x:q.x,y:solidGaitSurface(q.x),kind:q.kind,h:herbTypes[q.kind][4]*.55,loose:true});
+ return out;
+}
+function selectedHerb(){if(!human||swimming||objectRoute()!=='surface'||worldSelected?.kind!=='herb'||backpackItems().length>=backpackLimit)return null;return herbsIn(human.position.x-42,human.position.x+42).find(q=>q.id===worldSelected.key&&Math.abs(q.y-human.position.y-35)<45);}
+function herbIcon(kind){const [name,green,bloom]=herbTypes[kind];return '<svg viewBox="0 0 48 48" width="100%" height="100%"><path d="M24 42V9M24 29Q4 10 8 27Q13 36 24 29M24 22Q44 5 40 22Q35 31 24 22" stroke="'+green+'" fill="'+green+'" stroke-width="2"/><circle cx="24" cy="9" r="6" fill="'+bloom+'"/></svg>';}
+function paintHerb(ctx,q){
+ const [,green,bloom,shape]=herbTypes[q.kind],h=q.h;ctx.save();highlightSelected(ctx,'herb',q);ctx.translate(q.x,q.y);if(q.loose)ctx.rotate(.9);ctx.scale(h/24,h/24);
+ const leaf=(x,y,rx,ry,a,color)=>{ctx.fillStyle=color;ctx.beginPath();ctx.ellipse(x,y,rx,ry,a,0,Math.PI*2);ctx.fill();};
+ const stem=(x,y,curve=0)=>{ctx.strokeStyle=green;ctx.lineWidth=1.3;ctx.beginPath();ctx.moveTo(0,0);ctx.quadraticCurveTo(curve,-12,x,y);ctx.stroke();};
+ if(shape==='grass'){for(let j=-3;j<=3;j++){stem(j*3,-17-Math.abs(j%2)*6,j*1.5);if(j%2===0)leaf(j*3,-20,1.5,4,j*.12,bloom);}}
+ else if(shape==='fern'){for(let j=-2;j<=2;j++){const x=j*5,y=-23+Math.abs(j)*4;stem(x,y,j);for(let k=1;k<5;k++){const t=k/5;leaf(x*t-3,y*t,4,1.6,-.55,green);leaf(x*t+3,y*t,4,1.6,.55,bloom);}}}
+ else if(shape==='rosette'){for(let j=-3;j<=3;j++)leaf(j*3,-7-Math.abs(j%2)*2,2.8,10,j*.25, j%2?green:bloom);}
+ else if(shape==='cactus'){leaf(0,-12,5,13,0,green);leaf(-6,-10,3,7,-.4,green);leaf(6,-15,3,8,.4,green);for(let j=0;j<5;j++)leaf(-1,-4-j*4,.65,.8,0,bloom);}
+ else {for(let j=-1;j<=1;j++){const x=j*6,y=-21+Math.abs(j)*5;stem(x,y,j*2);leaf(x*.5-3,-9,4,2,-.5,green);leaf(x*.5+3,-13,4,2,.5,green);if(shape==='flower'){for(let k=0;k<5;k++)leaf(x+Math.cos(k*1.256)*2.6,y+Math.sin(k*1.256)*2.6,2.2,2.2,0,bloom);leaf(x,y,1.4,1.4,0,'#d3b66e');}else{leaf(x,y+3,6,5,0,green);for(let k=0;k<3;k++)leaf(x+k*2-2,y+k%2*3,1.8,1.8,0,bloom);}}}
+ ctx.restore();
+}
+worldOverlay(()=>{const ctx=r.context;for(const q of herbsIn(r.bounds.min.x-30,r.bounds.max.x+30))if(q.y>=r.bounds.min.y-40&&q.y<=r.bounds.max.y+40)paintHerb(ctx,q);});
+Events.on(e,'afterUpdate',()=>{const q=selectedHerb();herbButton.style.display=q?'block':'none';if(q)herbButton.title=herbTypes[q.kind][0];});
 </script></body></html>
